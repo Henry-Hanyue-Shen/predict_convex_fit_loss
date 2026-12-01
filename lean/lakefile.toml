@@ -1,0 +1,10 @@
+name = "PredictConvexFitLoss"
+defaultTargets = ["PredictConvexFitLoss"]
+
+[[lean_lib]]
+name = "PredictConvexFitLoss"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.30.0"
