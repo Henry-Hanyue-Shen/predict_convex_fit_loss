@@ -1,0 +1,45 @@
+% Shared black-and-white layout. Every standalone page is 17.8 by 10.4 cm
+% before the document class adds its 4 pt border.
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta}
+\input{figure_values.tex}
+\pgfplotsset{
+  original/.style={
+    scale only axis, width=14.9cm, height=6.6cm,
+    at={(1.95cm,2.1cm)}, anchor=south west,
+    font=\fontsize{10}{12}\selectfont,
+    label style={font=\fontsize{10}{12}\selectfont},
+    tick label style={font=\fontsize{9}{11}\selectfont},
+    title style={font=\fontsize{10}{12}\selectfont},
+    axis line style={black,line width=0.5pt}, tick style={black},
+    axis background/.style={fill=white},
+    grid=major, grid style={black,densely dotted,line width=0.15pt},
+    minor tick num=0, tick align=outside,
+    legend style={font=\fontsize{9}{11}\selectfont,draw=none,
+      fill=white,cells={anchor=west},inner sep=3pt},
+    line width=0.9pt, mark size=2.3pt, unbounded coords=jump,
+    every axis plot/.append style={black},
+    scaled ticks=false,
+  },
+  panel/.style={original,width=6.35cm,height=6.4cm,at={(1.55cm,2.2cm)}},
+  right panel/.style={panel,at={(10.85cm,2.2cm)}},
+  series a/.style={black,solid},
+  series b/.style={black,dashed},
+  series c/.style={black,densely dotted},
+  series d/.style={black,dashdotted},
+  series e/.style={black,dash pattern=on 7pt off 2pt},
+  series f/.style={black,dash pattern=on 7pt off 2pt on 1pt off 2pt on 1pt off 2pt},
+}
+\newcommand{\FigureTitle}[1]{%
+  \node[anchor=center,font=\fontsize{11}{13}\selectfont] at (8.9,9.85) {#1};}
+\newcommand{\FigureFooter}[1]{%
+  \node[anchor=center,align=center,font=\fontsize{9}{11}\selectfont,text width=16.8cm]
+    at (8.9,0.45) {#1};}
+\newcommand{\FigureBounds}{%
+  \pgfresetboundingbox
+  \path[use as bounding box] (0,0) rectangle (17.8,10.4);}

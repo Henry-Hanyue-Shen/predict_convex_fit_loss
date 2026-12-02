@@ -1,0 +1,5 @@
+family,C_D,error_0,error_1,error_2,qp_budget_percent
+Exponential cosine,$0.211491$,$-0.963$,$-0.356$,$-0.129$,$98.415^{\dagger}$
+Nested exponential,$0.0373868$,$+0.332$,$+0.100$,$+0.033$,$100.453^{\dagger}$
+Fourfold energy,$341.726$,$-7.385$,$-2.725$,$-0.988$,$88.602$
+Two-harmonic energy,$115175$,$-25.191$,$-10.030$,$-3.740$,$64.903$

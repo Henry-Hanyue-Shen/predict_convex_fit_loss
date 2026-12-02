@@ -1,0 +1,20 @@
+\documentclass[border=4pt]{standalone}
+\input{figure_style.tex}
+\begin{document}
+\begin{tikzpicture}
+\FigureTitle{\S4.2 / Table 1 --- Signed prediction error}
+\begin{axis}[original,xmin=0,xmax=8.4,ymin=-3.6,ymax=0.1,
+  xlabel={Displacement $t$ (preference units)},
+  ylabel={Signed relative error (\%)},
+  legend pos=north east]
+\addplot[series b,mark=none]
+  table[col sep=comma,x=t,y=linear_guide_percent]{csv/table1_error.csv};
+\addlegendentry{Empirical guide $\ErrorSlope\,t$}
+\addplot[only marks,mark=o,mark size=3pt,mark options={fill=white,line width=1pt}]
+  table[col sep=comma,x=t,y=signed_error_percent]{csv/table1_error.csv};
+\addlegendentry{$100(Kt^{9/2}/E_{\rm ref}-1)$}
+\end{axis}
+\FigureFooter{The guide uses the archived error at $t{=}1$, rounded to the paper's three decimals.}
+\FigureBounds
+\end{tikzpicture}
+\end{document}

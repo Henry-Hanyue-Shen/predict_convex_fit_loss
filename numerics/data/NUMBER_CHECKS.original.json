@@ -1,0 +1,1342 @@
+[
+  {
+    "section": "Abstract",
+    "quantity": "law error range (%)",
+    "printed": "-0.105",
+    "file": "04_sec5-3_table1_validation/NUMERICAL_REPORT.md",
+    "status": "found",
+    "matched_token": "-0.104620",
+    "matched_in": "04_sec5-3_table1_validation/NUMERICAL_REPORT.md",
+    "scale": "1"
+  },
+  {
+    "section": "Abstract",
+    "quantity": "law error range (%)",
+    "printed": "-3.345",
+    "file": "04_sec5-3_table1_validation/NUMERICAL_REPORT.md",
+    "status": "found",
+    "matched_token": "-3.344854",
+    "matched_in": "04_sec5-3_table1_validation/NUMERICAL_REPORT.md",
+    "scale": "1"
+  },
+  {
+    "section": "Abstract",
+    "quantity": "96-query median totals (ms)",
+    "printed": "0.652",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.0006519",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Abstract",
+    "quantity": "96-query median totals (ms)",
+    "printed": "33.0",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.0330165",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "5.1 eq.(15)",
+    "quantity": "P*",
+    "printed": "47.3927425110",
+    "file": "02_sec5-1_contact_constants/FINAL_MATH_CHECKS.json",
+    "status": "found",
+    "matched_token": "47.392742511048254738912052153332033533658916509958243124731601255532285891781573",
+    "matched_in": "02_sec5-1_contact_constants/FINAL_MATH_CHECKS.json",
+    "scale": "1"
+  },
+  {
+    "section": "5.1 eq.(15)",
+    "quantity": "rho*",
+    "printed": "123.5145606640",
+    "file": "02_sec5-1_contact_constants/FINAL_MATH_CHECKS.json",
+    "status": "found",
+    "matched_token": "123.51456066396609622039405354456870530661938444158421525975698914880687899162334",
+    "matched_in": "02_sec5-1_contact_constants/FINAL_MATH_CHECKS.json",
+    "scale": "1"
+  },
+  {
+    "section": "5.1 eq.(16)",
+    "quantity": "kappa",
+    "printed": "0.00129863225145",
+    "file": "02_sec5-1_contact_constants/FINAL_MATH_CHECKS.json",
+    "status": "found",
+    "matched_token": "0.0012986322514466161064917790839157614303277302988581993089167519175446839264840294",
+    "matched_in": "02_sec5-1_contact_constants/FINAL_MATH_CHECKS.json",
+    "scale": "1"
+  },
+  {
+    "section": "5.1 eq.(16)",
+    "quantity": "lambda",
+    "printed": "0.000155616664150",
+    "file": "02_sec5-1_contact_constants/FINAL_MATH_CHECKS.json",
+    "status": "found",
+    "matched_token": "0.00015561666414964823442312531723767827681449171337171160231987878169245826787393204",
+    "matched_in": "02_sec5-1_contact_constants/FINAL_MATH_CHECKS.json",
+    "scale": "1"
+  },
+  {
+    "section": "5.2 eq.(17)",
+    "quantity": "K",
+    "printed": "1.070383747734286e-4",
+    "file": "02_sec5-1_contact_constants/FINAL_MATH_CHECKS.json",
+    "status": "found",
+    "matched_token": "0.00010703837477342859466850421622769898258798765034525962490047899654090019513502466",
+    "matched_in": "02_sec5-1_contact_constants/FINAL_MATH_CHECKS.json",
+    "scale": "1"
+  },
+  {
+    "section": "5.2 eq.(17)",
+    "quantity": "K (pre-fit record)",
+    "printed": "1.070383747734286e-4",
+    "file": "03_sec5-2_predictions/predictions-before-fitting.json",
+    "status": "found",
+    "matched_token": "0.000107038374773428594668504216227698982587987650345259624900479",
+    "matched_in": "03_sec5-2_predictions/predictions-before-fitting.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "K t^(9/2)",
+    "printed": "2.09059e-7",
+    "file": "03_sec5-2_predictions/predictions-before-fitting.json",
+    "status": "found",
+    "matched_token": "0.000000209059325729352723961922297319724575367163379580585204883748",
+    "matched_in": "03_sec5-2_predictions/predictions-before-fitting.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "K t^(9/2)",
+    "printed": "4.73047e-6",
+    "file": "03_sec5-2_predictions/predictions-before-fitting.json",
+    "status": "found",
+    "matched_token": "0.00000473047254059240260870454205029375020497889018149708467154369",
+    "matched_in": "03_sec5-2_predictions/predictions-before-fitting.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "K t^(9/2)",
+    "printed": "1.07038e-4",
+    "file": "03_sec5-2_predictions/predictions-before-fitting.json",
+    "status": "found",
+    "matched_token": "0.000107038374773428594668504216227698982587987650345259624900479",
+    "matched_in": "03_sec5-2_predictions/predictions-before-fitting.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "K t^(9/2)",
+    "printed": "2.42200e-3",
+    "file": "03_sec5-2_predictions/predictions-before-fitting.json",
+    "status": "found",
+    "matched_token": "0.00242200194078331013565672552975040010494919177292650735183037",
+    "matched_in": "03_sec5-2_predictions/predictions-before-fitting.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "K t^(9/2)",
+    "printed": "5.48036e-2",
+    "file": "03_sec5-2_predictions/predictions-before-fitting.json",
+    "status": "found",
+    "matched_token": "0.0548036478839954404702741587085818790850496769767729279490453",
+    "matched_in": "03_sec5-2_predictions/predictions-before-fitting.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "K t^(9/2)",
+    "printed": "1.24006",
+    "file": "03_sec5-2_predictions/predictions-before-fitting.json",
+    "status": "found",
+    "matched_token": "1.24006499368105478945624347123220485373398618773837176413715",
+    "matched_in": "03_sec5-2_predictions/predictions-before-fitting.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "E_ref",
+    "printed": "2.09278e-7",
+    "file": "04_sec5-3_table1_validation/reference_60digit/reference-results.json",
+    "status": "found",
+    "matched_token": "0.000000209278271871197158556399876005455446772002242322132410769399",
+    "matched_in": "04_sec5-3_table1_validation/reference_60digit/reference-results.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "E_ref",
+    "printed": "4.74039e-6",
+    "file": "04_sec5-3_table1_validation/reference_60digit/reference-results.json",
+    "status": "found",
+    "matched_token": "0.00000474039099967338217133417090636271156371270336944108652990384",
+    "matched_in": "04_sec5-3_table1_validation/reference_60digit/reference-results.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "E_ref",
+    "printed": "1.07488e-4",
+    "file": "04_sec5-3_table1_validation/reference_60digit/reference-results.json",
+    "status": "found",
+    "matched_token": "0.000107488148959544158849787173649879373764288904869786461073767",
+    "matched_in": "04_sec5-3_table1_validation/reference_60digit/reference-results.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "E_ref",
+    "printed": "2.44244e-3",
+    "file": "04_sec5-3_table1_validation/reference_60digit/reference-results.json",
+    "status": "found",
+    "matched_token": "0.00244243983452014220571535219508908318386226149807825219578095",
+    "matched_in": "04_sec5-3_table1_validation/reference_60digit/reference-results.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "E_ref",
+    "printed": "5.57362e-2",
+    "file": "04_sec5-3_table1_validation/reference_60digit/reference-results.json",
+    "status": "found",
+    "matched_token": "0.05573621144013438293314882615330019493758660368764466240467",
+    "matched_in": "04_sec5-3_table1_validation/reference_60digit/reference-results.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "E_ref",
+    "printed": "1.28298",
+    "file": "04_sec5-3_table1_validation/reference_60digit/reference-results.json",
+    "status": "found",
+    "matched_token": "1.28297875356127137428804265482942785347452170782440868256458",
+    "matched_in": "04_sec5-3_table1_validation/reference_60digit/reference-results.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "law error (%)",
+    "printed": "-0.105",
+    "file": "04_sec5-3_table1_validation/NUMERICAL_REPORT.md",
+    "status": "found",
+    "matched_token": "-0.104620",
+    "matched_in": "04_sec5-3_table1_validation/NUMERICAL_REPORT.md",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "law error (%)",
+    "printed": "-0.209",
+    "file": "04_sec5-3_table1_validation/NUMERICAL_REPORT.md",
+    "status": "found",
+    "matched_token": "-0.209233",
+    "matched_in": "04_sec5-3_table1_validation/NUMERICAL_REPORT.md",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "law error (%)",
+    "printed": "-0.418",
+    "file": "04_sec5-3_table1_validation/NUMERICAL_REPORT.md",
+    "status": "found",
+    "matched_token": "-0.418441",
+    "matched_in": "04_sec5-3_table1_validation/NUMERICAL_REPORT.md",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "law error (%)",
+    "printed": "-0.837",
+    "file": "04_sec5-3_table1_validation/NUMERICAL_REPORT.md",
+    "status": "found",
+    "matched_token": "-0.836782",
+    "matched_in": "04_sec5-3_table1_validation/NUMERICAL_REPORT.md",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "law error (%)",
+    "printed": "-1.673",
+    "file": "04_sec5-3_table1_validation/NUMERICAL_REPORT.md",
+    "status": "found",
+    "matched_token": "-1.673174",
+    "matched_in": "04_sec5-3_table1_validation/NUMERICAL_REPORT.md",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "law error (%)",
+    "printed": "-3.345",
+    "file": "04_sec5-3_table1_validation/NUMERICAL_REPORT.md",
+    "status": "found",
+    "matched_token": "-3.344854",
+    "matched_in": "04_sec5-3_table1_validation/NUMERICAL_REPORT.md",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "QP discrepancy (%)",
+    "printed": "3.5317",
+    "file": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "status": "found",
+    "matched_token": "3.5317165601927325",
+    "matched_in": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.22168",
+    "file": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "status": "found",
+    "matched_token": "0.22167577353344736",
+    "matched_in": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.016452",
+    "file": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "status": "found",
+    "matched_token": "0.016452315295212294",
+    "matched_in": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.15507",
+    "file": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "status": "found",
+    "matched_token": "0.15506717887026067",
+    "matched_in": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.010041",
+    "file": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "status": "found",
+    "matched_token": "0.01004126355137469",
+    "matched_in": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.0041294",
+    "file": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "status": "found",
+    "matched_token": "0.004129376875194879",
+    "matched_in": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.0069453",
+    "file": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "status": "found",
+    "matched_token": "0.006945304697669741",
+    "matched_in": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.00058571",
+    "file": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "status": "found",
+    "matched_token": "0.0005857064610204077",
+    "matched_in": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.00034319",
+    "file": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "status": "found",
+    "matched_token": "0.00034318861654725197",
+    "matched_in": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.00042124",
+    "file": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "status": "found",
+    "matched_token": "0.000421237550329856",
+    "matched_in": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.00011283",
+    "file": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "status": "found",
+    "matched_token": "0.00011283240788362292",
+    "matched_in": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.00019983",
+    "file": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "status": "found",
+    "matched_token": "0.00019982901193760227",
+    "matched_in": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.00014401",
+    "file": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "status": "found",
+    "matched_token": "0.00014401336434488599",
+    "matched_in": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.00020338",
+    "file": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "status": "found",
+    "matched_token": "0.00020337601562836483",
+    "matched_in": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.00054463",
+    "file": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "status": "found",
+    "matched_token": "0.0005446294878641567",
+    "matched_in": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.0012552",
+    "file": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "status": "found",
+    "matched_token": "0.0012552422249623163",
+    "matched_in": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.044956",
+    "file": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "status": "found",
+    "matched_token": "0.04495565134967627",
+    "matched_in": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "scale": "1"
+  },
+  {
+    "section": "Table 1",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.26355",
+    "file": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "status": "found",
+    "matched_token": "0.26355110445130947",
+    "matched_in": "04_sec5-3_table1_validation/qp_refinement/refinement.csv",
+    "scale": "1"
+  },
+  {
+    "section": "5.3",
+    "quantity": "t=8, 8193-node discrepancy (%)",
+    "printed": "0.40733",
+    "file": "04_sec5-3_table1_validation/qp_refinement/refinement-followup.json",
+    "status": "found",
+    "matched_token": "0.4073348303056612",
+    "matched_in": "04_sec5-3_table1_validation/qp_refinement/refinement-followup.json",
+    "scale": "1"
+  },
+  {
+    "section": "5.3",
+    "quantity": "binary64 vs 60-digit agreement",
+    "printed": "1.16e-11",
+    "file": "04_sec5-3_table1_validation/patch_binary64/patch-validation.json",
+    "status": "found",
+    "matched_token": "1.1565637336730106e-09",
+    "matched_in": "04_sec5-3_table1_validation/patch_binary64/patch-validation.json",
+    "scale": "0.01"
+  },
+  {
+    "section": "5.3",
+    "quantity": "budget 65(0.01)^2",
+    "printed": "0.0065",
+    "file": "02_sec5-1_contact_constants/FINAL_MATH_CHECKS.json",
+    "status": "found",
+    "matched_token": "0.0065",
+    "matched_in": "02_sec5-1_contact_constants/FINAL_MATH_CHECKS.json",
+    "scale": "1"
+  },
+  {
+    "section": "5.3",
+    "quantity": "t_pred, rho_pred",
+    "printed": "2.4906075488",
+    "file": "02_sec5-1_contact_constants/FINAL_MATH_CHECKS.json",
+    "status": "found",
+    "matched_token": "2.4906075488010525224716476866917055465086839400880457221165484291272525079784052",
+    "matched_in": "02_sec5-1_contact_constants/FINAL_MATH_CHECKS.json",
+    "scale": "1"
+  },
+  {
+    "section": "5.3",
+    "quantity": "t_pred, rho_pred",
+    "printed": "121.0239531152",
+    "file": "02_sec5-1_contact_constants/FINAL_MATH_CHECKS.json",
+    "status": "found",
+    "matched_token": "121.02395311516504369792240585787699976011070050149616953764044071967962648364493",
+    "matched_in": "02_sec5-1_contact_constants/FINAL_MATH_CHECKS.json",
+    "scale": "1"
+  },
+  {
+    "section": "5.3",
+    "quantity": "reference RMSE at t_pred",
+    "printed": "0.0100525101",
+    "file": "04_sec5-3_table1_validation/reference_60digit/reference-results.json",
+    "status": "found",
+    "matched_token": "0.0100525100895303224601898586265730343486804481785737576060237",
+    "matched_in": "04_sec5-3_table1_validation/reference_60digit/reference-results.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "0.558",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.0005576",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "0.037",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "3.66e-05",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "0.582",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.000582",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "1.476",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.0014758",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "2.346",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.0023464",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "3.891",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.0038906",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "8.253",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.0082533",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "341.249",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.3412488",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "350.484",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.3504841",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "0.465",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.0004649",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "0.044",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "4.42e-05",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "0.513",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.0005135",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "1.187",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.0011869",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "7.911",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.0079109",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "9.070",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.0090702",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "8.599",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.0085988",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "1342.498",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "1.3424984",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "1351.703",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "1.3517026",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "0.520",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.0005204",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "0.181",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.0001813",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "0.652",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.0006519",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "1.342",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.0013419",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "31.830",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.0318298",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "33.017",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.0330165",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "7.445",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.0074446",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "5106.117",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "5.1061166",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "Table 2",
+    "quantity": "medians (ms)",
+    "printed": "5114.609",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "5.1146091",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "5.4",
+    "quantity": "96-query total ranges (ms)",
+    "printed": "0.432",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.000432",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "5.4",
+    "quantity": "96-query total ranges (ms)",
+    "printed": "1.009",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.0010088",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "5.4",
+    "quantity": "96-query total ranges (ms)",
+    "printed": "31.668",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.0316682",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "5.4",
+    "quantity": "96-query total ranges (ms)",
+    "printed": "34.289",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.0342888",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "5.4",
+    "quantity": "96-query total ranges (ms)",
+    "printed": "5034.882",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "5.0348819",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "5.4",
+    "quantity": "96-query total ranges (ms)",
+    "printed": "5226.300",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "5.2263",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1000"
+  },
+  {
+    "section": "5.4",
+    "quantity": "QP status counts",
+    "printed": "378",
+    "file": "04_sec5-3_table1_validation/NUMERICAL_REPORT.md",
+    "status": "found",
+    "matched_token": "378",
+    "matched_in": "04_sec5-3_table1_validation/NUMERICAL_REPORT.md",
+    "scale": "1"
+  },
+  {
+    "section": "5.4",
+    "quantity": "QP status counts",
+    "printed": "177",
+    "file": "04_sec5-3_table1_validation/NUMERICAL_REPORT.md",
+    "status": "found",
+    "matched_token": "177",
+    "matched_in": "04_sec5-3_table1_validation/NUMERICAL_REPORT.md",
+    "scale": "1"
+  },
+  {
+    "section": "5.4",
+    "quantity": "QP status counts",
+    "printed": "201",
+    "file": "04_sec5-3_table1_validation/NUMERICAL_REPORT.md",
+    "status": "found",
+    "matched_token": "201",
+    "matched_in": "04_sec5-3_table1_validation/NUMERICAL_REPORT.md",
+    "scale": "1"
+  },
+  {
+    "section": "5.4",
+    "quantity": "borderline query",
+    "printed": "2.48938518",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "2.4893851789280466",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1"
+  },
+  {
+    "section": "5.4",
+    "quantity": "borderline query",
+    "printed": "0.00648566",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.006485656663377297",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1"
+  },
+  {
+    "section": "5.4",
+    "quantity": "borderline query",
+    "printed": "0.00655391",
+    "file": "05_sec5-4_table2_timing_screening/summary.json",
+    "status": "found",
+    "matched_token": "0.006553914115752886",
+    "matched_in": "05_sec5-4_table2_timing_screening/summary.json",
+    "scale": "1"
+  },
+  {
+    "section": "5.4 dispatch",
+    "quantity": "settings, SLSQP calls",
+    "printed": "108",
+    "file": "06_sec5-4_full_dispatch/RESULTS.md",
+    "status": "found",
+    "matched_token": "108",
+    "matched_in": "06_sec5-4_full_dispatch/RESULTS.md",
+    "scale": "1"
+  },
+  {
+    "section": "5.4 dispatch",
+    "quantity": "settings, SLSQP calls",
+    "printed": "3852",
+    "file": "06_sec5-4_full_dispatch/RESULTS.md",
+    "status": "found",
+    "matched_token": "3852",
+    "matched_in": "06_sec5-4_full_dispatch/RESULTS.md",
+    "scale": "1"
+  },
+  {
+    "section": "5.4 dispatch",
+    "quantity": "P1 (MW)",
+    "printed": "75",
+    "file": "06_sec5-4_full_dispatch/dispatch-summary.json",
+    "status": "found",
+    "matched_token": "74.99999999999996",
+    "matched_in": "06_sec5-4_full_dispatch/dispatch-summary.json",
+    "scale": "1"
+  },
+  {
+    "section": "5.4 dispatch",
+    "quantity": "widest correction interval (MW)",
+    "printed": "28.925",
+    "file": "06_sec5-4_full_dispatch/RESULTS.md",
+    "status": "found",
+    "matched_token": "28.9252",
+    "matched_in": "06_sec5-4_full_dispatch/RESULTS.md",
+    "scale": "1"
+  },
+  {
+    "section": "5.4 dispatch",
+    "quantity": "widest correction interval (MW)",
+    "printed": "65.860",
+    "file": "06_sec5-4_full_dispatch/RESULTS.md",
+    "status": "found",
+    "matched_token": "65.8604",
+    "matched_in": "06_sec5-4_full_dispatch/RESULTS.md",
+    "scale": "1"
+  },
+  {
+    "section": "5.4 dispatch",
+    "quantity": "max paired objective change",
+    "printed": "3.86e-8",
+    "file": "06_sec5-4_full_dispatch/dispatch-summary.csv",
+    "status": "NOT FOUND",
+    "matched_token": null,
+    "matched_in": null,
+    "scale": null
+  },
+  {
+    "section": "5.4 dispatch",
+    "quantity": "max coordinate change",
+    "printed": "7.70e-4",
+    "file": "06_sec5-4_full_dispatch/dispatch-summary.json",
+    "status": "found",
+    "matched_token": "0.0007698286107622465",
+    "matched_in": "06_sec5-4_full_dispatch/dispatch-summary.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 3",
+    "quantity": "loss exponents 17/6, 13/4, 9/2",
+    "printed": "2.8333333333",
+    "file": "08_sec6-1_table3_sec6-2_eq21/checks.json",
+    "status": "found",
+    "matched_token": "2.833333333333333333333333333333333333333333333333333333333333333333333",
+    "matched_in": "08_sec6-1_table3_sec6-2_eq21/checks.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 3",
+    "quantity": "loss exponents 17/6, 13/4, 9/2",
+    "printed": "3.25",
+    "file": "08_sec6-1_table3_sec6-2_eq21/checks.json",
+    "status": "found",
+    "matched_token": "3.25",
+    "matched_in": "08_sec6-1_table3_sec6-2_eq21/checks.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 3",
+    "quantity": "loss exponents 17/6, 13/4, 9/2",
+    "printed": "4.5",
+    "file": "08_sec6-1_table3_sec6-2_eq21/checks.json",
+    "status": "found",
+    "matched_token": "4.5",
+    "matched_in": "08_sec6-1_table3_sec6-2_eq21/checks.json",
+    "scale": "1"
+  },
+  {
+    "section": "6.2 eq.(21)",
+    "quantity": "kappa = e, lambda = 3e",
+    "printed": "2.718281828",
+    "file": "08_sec6-1_table3_sec6-2_eq21/checks.json",
+    "status": "found",
+    "matched_token": "2.71828182845904523536",
+    "matched_in": "08_sec6-1_table3_sec6-2_eq21/checks.json",
+    "scale": "1"
+  },
+  {
+    "section": "6.2 eq.(21)",
+    "quantity": "kappa = e, lambda = 3e",
+    "printed": "8.154845485",
+    "file": "08_sec6-1_table3_sec6-2_eq21/checks.json",
+    "status": "found",
+    "matched_token": "8.154845485377135706081",
+    "matched_in": "08_sec6-1_table3_sec6-2_eq21/checks.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 4",
+    "quantity": "C_D",
+    "printed": "0.211491",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "0.21149142094482673",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 4",
+    "quantity": "C_D",
+    "printed": "0.0373868",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "0.03738675447821641",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 4",
+    "quantity": "C_D",
+    "printed": "341.726",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "341.72568956238536",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 4",
+    "quantity": "C_D",
+    "printed": "115175",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "115175.22125335428",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 4",
+    "quantity": "parameter error (%)",
+    "printed": "-0.963",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "-0.963348789772811",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 4",
+    "quantity": "parameter error (%)",
+    "printed": "-0.356",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "-0.35567260156832425",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 4",
+    "quantity": "parameter error (%)",
+    "printed": "-0.129",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "-0.12903224946388958",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 4",
+    "quantity": "parameter error (%)",
+    "printed": "0.332",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "0.33155072488963033",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 4",
+    "quantity": "parameter error (%)",
+    "printed": "0.100",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "0.1",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 4",
+    "quantity": "parameter error (%)",
+    "printed": "0.033",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "0.03341983097056586",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 4",
+    "quantity": "parameter error (%)",
+    "printed": "-7.385",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "-7.385305904995958",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 4",
+    "quantity": "parameter error (%)",
+    "printed": "-2.725",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "-2.72473571202945",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 4",
+    "quantity": "parameter error (%)",
+    "printed": "-0.988",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "-0.988474584792321",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 4",
+    "quantity": "parameter error (%)",
+    "printed": "-25.191",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "-25.191334844141533",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 4",
+    "quantity": "parameter error (%)",
+    "printed": "-10.030",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "-10.029979061526415",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 4",
+    "quantity": "parameter error (%)",
+    "printed": "-3.740",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "-3.7398308254553196",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "1"
+  },
+  {
+    "section": "Table 4",
+    "quantity": "QP loss / budget (%)",
+    "printed": "98.415",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "0.9841517738122276",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "100"
+  },
+  {
+    "section": "Table 4",
+    "quantity": "QP loss / budget (%)",
+    "printed": "100.453",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "1.004525140352697",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "100"
+  },
+  {
+    "section": "Table 4",
+    "quantity": "QP loss / budget (%)",
+    "printed": "88.602",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "0.8860171627510152",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "100"
+  },
+  {
+    "section": "Table 4",
+    "quantity": "QP loss / budget (%)",
+    "printed": "64.903",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "0.6490265357042179",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "100"
+  },
+  {
+    "section": "6.3",
+    "quantity": "contact data (n, kappa, lambda)",
+    "printed": "15",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "15.0",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "1"
+  },
+  {
+    "section": "6.3",
+    "quantity": "contact data (n, kappa, lambda)",
+    "printed": "8",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "8.154845485377136",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "1"
+  },
+  {
+    "section": "6.3",
+    "quantity": "contact data (n, kappa, lambda)",
+    "printed": "143",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "143.0",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "1"
+  },
+  {
+    "section": "6.3",
+    "quantity": "contact data (n, kappa, lambda)",
+    "printed": "53.1",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "53.1",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "1"
+  },
+  {
+    "section": "6.3",
+    "quantity": "checked ranges of t",
+    "printed": "0.1",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "0.06555436425653907",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "1"
+  },
+  {
+    "section": "6.3",
+    "quantity": "checked ranges of t",
+    "printed": "0.02",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "0.02355901699871758",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "1"
+  },
+  {
+    "section": "6.3",
+    "quantity": "checked ranges of t",
+    "printed": "0.0048",
+    "file": "09_sec6-3_table4/paper_comparison_data.json",
+    "status": "found",
+    "matched_token": "0.0048",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "1"
+  },
+  {
+    "section": "6.3",
+    "quantity": "2048-to-4096 change, corrected-loss difference",
+    "printed": "7.4e-5",
+    "file": "09_sec6-3_table4",
+    "status": "found",
+    "matched_token": "7.376575044323138e-05",
+    "matched_in": "09_sec6-3_table4/three_added_families/qp_baseline/all_results.json",
+    "scale": "1"
+  },
+  {
+    "section": "6.3",
+    "quantity": "2048-to-4096 change, corrected-loss difference",
+    "printed": "7.7e-6",
+    "file": "09_sec6-3_table4",
+    "status": "found",
+    "matched_token": "7.677947301276689e-06",
+    "matched_in": "09_sec6-3_table4/paper_comparison_data.json",
+    "scale": "1"
+  },
+  {
+    "section": "5.3",
+    "quantity": "39 interior dual-potential samples (loop j = 1..39)",
+    "printed": "symbolic",
+    "file": "04_sec5-3_table1_validation/reference_60digit/compute_dispatch_reference.py",
+    "status": "found (text)",
+    "matched_token": null,
+    "matched_in": "04_sec5-3_table1_validation/reference_60digit/compute_dispatch_reference.py",
+    "scale": null
+  },
+  {
+    "section": "6.4",
+    "quantity": "exact loss 2*pi*t^2/19 in the span {1, cos 2theta}",
+    "printed": "symbolic",
+    "file": "02_sec5-1_contact_constants/MATH_INVARIANTS.md",
+    "status": "found (text)",
+    "matched_token": null,
+    "matched_in": "02_sec5-1_contact_constants/MATH_INVARIANTS.md",
+    "scale": null
+  }
+]

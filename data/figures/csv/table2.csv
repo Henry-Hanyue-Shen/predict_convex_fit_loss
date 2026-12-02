@@ -1,0 +1,4 @@
+method,preparation_ms,queries_ms,total_ms
+Prediction,0.520,0.181,0.652
+Moment fit,1.342,31.830,33.017
+Quadratic-program fit,7.445,5106.117,5114.609

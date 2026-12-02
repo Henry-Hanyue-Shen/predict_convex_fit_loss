@@ -1,0 +1,135 @@
+[
+  {
+    "file": "qp_refinement/refinement.json",
+    "pointer": "/results/0",
+    "t": 0.25,
+    "n": 1025,
+    "printed_status": "Solved"
+  },
+  {
+    "file": "qp_refinement/refinement.json",
+    "pointer": "/results/1",
+    "t": 0.5,
+    "n": 1025,
+    "printed_status": "Solved"
+  },
+  {
+    "file": "qp_refinement/refinement.json",
+    "pointer": "/results/2",
+    "t": 1.0,
+    "n": 1025,
+    "printed_status": "Solved"
+  },
+  {
+    "file": "qp_refinement/refinement.json",
+    "pointer": "/results/3",
+    "t": 2.0,
+    "n": 1025,
+    "printed_status": "Solved"
+  },
+  {
+    "file": "qp_refinement/refinement.json",
+    "pointer": "/results/4",
+    "t": 4.0,
+    "n": 1025,
+    "printed_status": "AlmostSolved"
+  },
+  {
+    "file": "qp_refinement/refinement.json",
+    "pointer": "/results/5",
+    "t": 8.0,
+    "n": 1025,
+    "printed_status": "AlmostSolved"
+  },
+  {
+    "file": "qp_refinement/refinement.json",
+    "pointer": "/results/6",
+    "t": 0.25,
+    "n": 2049,
+    "printed_status": "Solved"
+  },
+  {
+    "file": "qp_refinement/refinement.json",
+    "pointer": "/results/7",
+    "t": 0.5,
+    "n": 2049,
+    "printed_status": "Solved"
+  },
+  {
+    "file": "qp_refinement/refinement.json",
+    "pointer": "/results/8",
+    "t": 1.0,
+    "n": 2049,
+    "printed_status": "Solved"
+  },
+  {
+    "file": "qp_refinement/refinement.json",
+    "pointer": "/results/9",
+    "t": 2.0,
+    "n": 2049,
+    "printed_status": "AlmostSolved"
+  },
+  {
+    "file": "qp_refinement/refinement.json",
+    "pointer": "/results/10",
+    "t": 4.0,
+    "n": 2049,
+    "printed_status": "AlmostSolved"
+  },
+  {
+    "file": "qp_refinement/refinement.json",
+    "pointer": "/results/11",
+    "t": 8.0,
+    "n": 2049,
+    "printed_status": "AlmostSolved"
+  },
+  {
+    "file": "qp_refinement/refinement.json",
+    "pointer": "/results/12",
+    "t": 0.25,
+    "n": 4097,
+    "printed_status": "Solved"
+  },
+  {
+    "file": "qp_refinement/refinement.json",
+    "pointer": "/results/13",
+    "t": 0.5,
+    "n": 4097,
+    "printed_status": "Solved"
+  },
+  {
+    "file": "qp_refinement/refinement.json",
+    "pointer": "/results/14",
+    "t": 1.0,
+    "n": 4097,
+    "printed_status": "Solved"
+  },
+  {
+    "file": "qp_refinement/refinement.json",
+    "pointer": "/results/15",
+    "t": 2.0,
+    "n": 4097,
+    "printed_status": "AlmostSolved"
+  },
+  {
+    "file": "qp_refinement/refinement.json",
+    "pointer": "/results/16",
+    "t": 4.0,
+    "n": 4097,
+    "printed_status": "AlmostSolved"
+  },
+  {
+    "file": "qp_refinement/refinement.json",
+    "pointer": "/results/17",
+    "t": 8.0,
+    "n": 4097,
+    "printed_status": "AlmostSolved"
+  },
+  {
+    "file": "qp_refinement/refinement-followup.json",
+    "pointer": "/results/0",
+    "t": 8.0,
+    "n": 8193,
+    "printed_status": "AlmostSolved"
+  }
+]

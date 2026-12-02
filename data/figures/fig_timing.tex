@@ -1,0 +1,23 @@
+\documentclass[border=4pt]{standalone}
+\input{figure_style.tex}
+\begin{document}
+\begin{tikzpicture}
+\FigureTitle{Original query timings --- \S4.3 / Table 2}
+\begin{axis}[original,ymode=log,xmode=log,
+  xlabel={Number of queries (queries)},ylabel={Median total time (milliseconds)},
+  xtick={6,24,96},xticklabels={6,24,96},enlarge x limits=0.06,
+  legend style={at={(0.62,0.55)},anchor=center}]
+\addplot[series a,mark=o,mark options={fill=white,solid}]
+  table[col sep=comma,x=queries,y=law_median_total_ms]{csv/timing.csv};
+\addlegendentry{Prediction}
+\addplot[series b,mark=square,mark options={fill=white,solid}]
+  table[col sep=comma,x=queries,y=patch_median_total_ms]{csv/timing.csv};
+\addlegendentry{Moment fit}
+\addplot[series c,mark=triangle*,mark options={fill=black,solid}]
+  table[col sep=comma,x=queries,y=qp_median_total_ms]{csv/timing.csv};
+\addlegendentry{Quadratic-program (QP) fit}
+\end{axis}
+\FigureFooter{Original Python runs on the recorded machine; three-run medians, one thread.}
+\FigureBounds
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,80 @@
+% Generated from csv/table1.csv through csv/table4.csv.
+% The overview supplies booktabs, graphicx and the document environment.
+\begin{table}[!htbp]
+\centering
+\caption{Paper Table 1. Predictions and corrected quadratic-program discrepancies.}
+\label{tab:original-table1}
+\begingroup
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+$t$ & $Kt^{9/2}$ & $E_{\rm ref}$ & Law (\%) & \multicolumn{3}{c}{Quadratic-program discrepancy (\%)}\\
+\cmidrule(lr){5-7} &&&&1025 nodes&2049 nodes&4097 nodes\\
+\midrule
+0.25 & $2.09059\times10^{-7}$ & $2.09278\times10^{-7}$ & $-0.105$ & $3.5317$ & $0.22168$ & $0.016452$ \\
+0.5 & $4.73047\times10^{-6}$ & $4.74039\times10^{-6}$ & $-0.209$ & $0.15507$ & $0.010041$ & $0.0041294$ \\
+1 & $1.07038\times10^{-4}$ & $1.07488\times10^{-4}$ & $-0.418$ & $0.0069453$ & $0.00058571$ & $0.00034319$ \\
+2 & $2.42200\times10^{-3}$ & $2.44244\times10^{-3}$ & $-0.837$ & $0.00042124$ & $0.00011283^{\dagger}$ & $0.00019983^{\dagger}$ \\
+4 & $5.48036\times10^{-2}$ & $5.57362\times10^{-2}$ & $-1.673$ & $0.00014401^{\dagger}$ & $0.00020338^{\dagger}$ & $0.00054463^{\dagger}$ \\
+8 & $1.24006\times10^{0}$ & $1.28298\times10^{0}$ & $-3.345$ & $0.0012552^{\dagger}$ & $0.044956^{\dagger}$ & $0.26355^{\dagger}$ \\
+\bottomrule
+\end{tabular}
+\endgroup
+\par\smallskip\begin{minipage}{0.97\linewidth}\footnotesize Losses are unnormalized integrals over $[10,75]$ megawatts. The law column is $100(Kt^{9/2}/E_{\rm ref}-1)$; the last three columns include the convexity correction. A dagger means \texttt{AlmostSolved}; the other entries are \texttt{Solved}.\end{minipage}
+\end{table}
+\begin{table}[!htbp]
+\centering
+\caption{Paper Table 2. Original median time for 96 queries, in milliseconds.}
+\label{tab:original-table2}
+\begingroup
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrr}
+\toprule
+Method & Preparation & Queries & Total\\
+\midrule
+Prediction & 0.520 & 0.181 & 0.652 \\
+Moment fit & 1.342 & 31.830 & 33.017 \\
+Quadratic-program fit & 7.445 & 5106.117 & 5114.609 \\
+\bottomrule
+\end{tabular}
+\endgroup
+\par\smallskip\begin{minipage}{0.97\linewidth}\footnotesize Each column is its own median over three runs; preparation and query medians need not add to the total median.\end{minipage}
+\end{table}
+\begin{table}[!htbp]
+\centering
+\caption{Paper Table 3. Squared-loss laws for ordinary convex fits.}
+\label{tab:original-table3}
+\begingroup
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{p{6.3cm}ll}
+\toprule
+Target $f_t(x)$ and domain & $q_t(x)$ near zero & Leading $E_2(t)$\\
+\midrule
+$e^x(x^2-4x+6)-6-2x-tx^2/2$, $[-2,2]$ & $-t+x^2+O(x^3)$ & $\frac{80\sqrt5}{567}t^{9/2}$ \\[5pt]
+$x^8/56-tx^2/2$, $[-1,1]$ & $-t+x^6$ & $\frac{7^{5/6}}{64}\mathcal{E}_{3,2}t^{17/6}$ \\[5pt]
+$\cosh x-1-(1+t)x^2/2-x^4/24$, $[-1,1]$ & $-t+x^4/24+O(x^6)$ & $\frac{10}{3}120^{1/4}\mathcal{E}_{2,2}t^{13/4}$ \\[5pt]
+\bottomrule
+\end{tabular}
+\endgroup
+\par\smallskip\begin{minipage}{0.97\linewidth}\footnotesize Target definitions and curvature expressions are transcribed from paper Table 3. The archive supports the polynomial and hyperbolic-cosine contact checks and the three leading factors and exponents; it has no separate derivative check for the first target. The symbol $\mathcal E_{m,2}$ denotes the paper's normalized model loss.\end{minipage}
+\end{table}
+\begin{table}[!htbp]
+\centering
+\caption{Paper Table 4. Angular budget predictions and fitted loss.}
+\label{tab:original-table4}
+\begingroup
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrr}
+\toprule
+Family & $C_D$ & \multicolumn{3}{c}{Parameter error (\%) at budget} & Fit / budget (\%)\\
+\cmidrule(lr){3-5}&&$10^{-6}$&$10^{-8}$&$10^{-10}$&at $10^{-8}$\\
+\midrule
+Exponential cosine & $0.211491$ & $-0.963$ & $-0.356$ & $-0.129$ & $98.415^{\dagger}$ \\
+Nested exponential & $0.0373868$ & $+0.332$ & $+0.100$ & $+0.033$ & $100.453^{\dagger}$ \\
+Fourfold energy & $341.726$ & $-7.385$ & $-2.725$ & $-0.988$ & $88.602$ \\
+Two-harmonic energy & $115175$ & $-25.191$ & $-10.030$ & $-3.740$ & $64.903$ \\
+\bottomrule
+\end{tabular}
+\endgroup
+\par\smallskip\begin{minipage}{0.97\linewidth}\footnotesize Parameter error is $100(t_{\rm pred}/t_{\rm ref}-1)$. The last column is $100E_{\rm QP}/10^{-8}$ at the predicted parameter; a dagger means \texttt{AlmostSolved}, otherwise \texttt{Solved}.\end{minipage}
+\end{table}

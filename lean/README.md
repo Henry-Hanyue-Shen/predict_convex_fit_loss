@@ -1,7 +1,7 @@
-# Lean formalization: Predicting Convex-Fitting Loss Near Critical Multiobjective Preferences
+# Lean formalization of Predicting Convex-Fitting Loss Near Critical Multiobjective Preferences
 
 **Paper.** Henry H. Shen and Pavel B. Dubovski, *Predicting Convex-Fitting Loss Near Critical
-Multiobjective Preferences*, EMO 2027 (Evolutionary Multi-Criterion Optimization), Springer LNCS.
+Multiobjective Preferences*, Evolutionary Multi-Criterion Optimization (EMO 2027), Springer Lecture Notes in Computer Science.
 
 The paper predicts the minimum loss of fitting a convex function to a target that has just crossed
 the boundary of convexity. Near an isolated interior curvature contact of order `2m`, the minimum
@@ -11,12 +11,11 @@ contact this is the `t^{9/2}` law. The law extends to support functions and loss
 transfers to prescribed representations under a feasible approximation condition. This folder
 contains a Lean 4 formalization of these results on top of Mathlib.
 
-All theorems and deductions of the paper are formalized here with the assistance of large language models.
+The theorems and deductions of the paper are formalized in `lean/` with the assistance of large language models.
 
-"Deductions" are the mathematical claims derived in the text: instantiations, scaling arguments and
-remarks that state a consequence. Numerical computations are not deductions and are not formalized;
-see [What is not formalized](#what-is-not-formalized). The complete audit, statement by statement,
-is in [`CLAIM_MAP.md`](CLAIM_MAP.md).
+Deductions include instantiations, scaling arguments and consequences stated in remarks.
+[`CLAIM_MAP.md`](CLAIM_MAP.md) maps every statement; [Numerical evidence](#numerical-evidence)
+describes the computations.
 
 ## Build
 
@@ -51,14 +50,12 @@ lake build 2>&1 | grep "depends on axioms"
 depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-These are the three standard axioms of Lean's classical logic. No `sorry`, no `admit` and no
-additional axiom occurs in the sources:
+These are the three standard axioms of Lean's classical logic. This source check returns no matches:
 
 ```
 grep -rnE "sorry|admit|^axiom" PredictConvexFitLoss PredictConvexFitLoss.lean
 ```
 
-returns nothing.
 
 ## Paper statements and their Lean names
 
@@ -107,17 +104,17 @@ All names are in namespace `PredictConvexFitLoss`; files are in `PredictConvexFi
 | `TextDeductions.lean` | deductions stated in the running text of Sections 2 and 3 |
 | `RationalIdentities.lean` | auxiliary rational identities |
 
-## What is not formalized
+## Numerical evidence
 
-Numerical computations only:
+The numerical programs in [`../numerics/`](../numerics/) supply the following results and complement the formal proofs:
 
 - the decimal values of `P_*`, `ρ_*`, `κ`, `λ`, `K` in eqs. (16)–(18), and of `C_D`, `t_pred`, `ρ_pred`;
-  in particular the existence of the contact of the worked example rests on the numerical solution
-  (16), so the worked-example results are proved for any contact `(P_*, ρ_*)` of the model;
+  equation (16) locates the worked example's contact numerically; its formal results hold for
+  any contact `(P_*, ρ_*)` of the model;
 - reference fits, quadratic-program runs, solver statuses and checked parameter ranges;
 - timings and the fitted numbers of Tables 1, 2 and 4; the figure.
 
-Two results that the paper cites from the literature are not re-proved in general: the
-characterization of support functions by `h ≥ 0` and `h''+h ≥ 0` as a measure, and the sufficiency of
-the nodal constraints for piecewise-sine interpolants. The cases the paper uses are proved
-(`mem_supportClass_of_PW`, `supportClass_L_nonneg_of_smooth`, `supportClass_nodal_constraints`).
+For the cited support-function characterization by `h ≥ 0` and `h''+h ≥ 0` as a measure, and
+the sufficiency of nodal constraints for piecewise-sine interpolants, we prove the cases used in
+the paper (`mem_supportClass_of_PW`, `supportClass_L_nonneg_of_smooth`,
+`supportClass_nodal_constraints`).

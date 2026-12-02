@@ -1,0 +1,2771 @@
+[
+  {
+    "id": 0,
+    "paper_location": "Abstract; §1; §4.2; §4.3; §5",
+    "quantity": "law error range (%)",
+    "printed": "0.105",
+    "fixture_value": "-0.105",
+    "source": {
+      "file": "4.2_table1/reference_60digit/reference-results.json",
+      "pointer": "/rows/0/prediction_relative_percent",
+      "operation": "absolute value"
+    },
+    "rust": {
+      "file": "numerics/output/references/reference-results.json",
+      "pointer": "/rows/0/prediction_relative_percent",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 1,
+    "paper_location": "Abstract; §1; §4.2; §4.3; §5",
+    "quantity": "law error range (%)",
+    "printed": "3.345",
+    "fixture_value": "-3.345",
+    "source": {
+      "file": "4.2_table1/reference_60digit/reference-results.json",
+      "pointer": "/rows/5/prediction_relative_percent",
+      "operation": "absolute value"
+    },
+    "rust": {
+      "file": "numerics/output/references/reference-results.json",
+      "pointer": "/rows/5/prediction_relative_percent",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 2,
+    "paper_location": "Abstract; §1; §5",
+    "quantity": "96-query median totals (ms)",
+    "printed": "0.652",
+    "fixture_value": "0.652",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/6/total_wall_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": ""
+  },
+  {
+    "id": 3,
+    "paper_location": "Abstract; §1; §5",
+    "quantity": "96-query median totals (ms)",
+    "printed": "33.0",
+    "fixture_value": "33.0",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/7/total_wall_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": ""
+  },
+  {
+    "id": 4,
+    "paper_location": "§4.1",
+    "quantity": "P*",
+    "printed": "47.3927425110",
+    "fixture_value": "47.3927425110",
+    "source": {
+      "file": "4.1_contact/FINAL_MATH_CHECKS.json",
+      "pointer": "/P_star"
+    },
+    "rust": {
+      "file": "numerics/output/contact/contact.json",
+      "pointer": "/P_star",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 5,
+    "paper_location": "§4.1",
+    "quantity": "rho*",
+    "printed": "123.5145606640",
+    "fixture_value": "123.5145606640",
+    "source": {
+      "file": "4.1_contact/FINAL_MATH_CHECKS.json",
+      "pointer": "/rho_star"
+    },
+    "rust": {
+      "file": "numerics/output/contact/contact.json",
+      "pointer": "/rho_star",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 6,
+    "paper_location": "§4.1",
+    "quantity": "kappa",
+    "printed": "0.00129863225145",
+    "fixture_value": "0.00129863225145",
+    "source": {
+      "file": "4.1_contact/FINAL_MATH_CHECKS.json",
+      "pointer": "/kappa"
+    },
+    "rust": {
+      "file": "numerics/output/contact/contact.json",
+      "pointer": "/kappa",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 7,
+    "paper_location": "§4.1",
+    "quantity": "lambda",
+    "printed": "0.000155616664150",
+    "fixture_value": "0.000155616664150",
+    "source": {
+      "file": "4.1_contact/FINAL_MATH_CHECKS.json",
+      "pointer": "/lambda"
+    },
+    "rust": {
+      "file": "numerics/output/contact/contact.json",
+      "pointer": "/lambda",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 8,
+    "paper_location": "§4.1",
+    "quantity": "K",
+    "printed": "1.070383747734286e-4",
+    "fixture_value": "1.070383747734286e-4",
+    "source": {
+      "file": "4.1_contact/FINAL_MATH_CHECKS.json",
+      "pointer": "/K"
+    },
+    "rust": {
+      "file": "numerics/output/contact/contact.json",
+      "pointer": "/K",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 9,
+    "paper_location": "§4.1",
+    "quantity": "K (pre-fit record)",
+    "printed": "1.070383747734286e-4",
+    "fixture_value": "1.070383747734286e-4",
+    "source": {
+      "file": "4.1_predictions/predictions-before-fitting.json",
+      "pointer": "/K"
+    },
+    "rust": {
+      "file": "numerics/output/contact/predictions-before-fitting.json",
+      "pointer": "/K",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 10,
+    "paper_location": "§4.2 Table 1, t=0.25",
+    "quantity": "K t^(9/2)",
+    "printed": "2.09059e-7",
+    "fixture_value": "2.09059e-7",
+    "source": {
+      "file": "4.1_predictions/predictions-before-fitting.json",
+      "pointer": "/rows/0/predicted_integrated_loss"
+    },
+    "rust": {
+      "file": "numerics/output/contact/predictions-before-fitting.json",
+      "pointer": "/rows/0/predicted_integrated_loss",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 11,
+    "paper_location": "§4.2 Table 1, t=0.5",
+    "quantity": "K t^(9/2)",
+    "printed": "4.73047e-6",
+    "fixture_value": "4.73047e-6",
+    "source": {
+      "file": "4.1_predictions/predictions-before-fitting.json",
+      "pointer": "/rows/1/predicted_integrated_loss"
+    },
+    "rust": {
+      "file": "numerics/output/contact/predictions-before-fitting.json",
+      "pointer": "/rows/1/predicted_integrated_loss",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 12,
+    "paper_location": "§4.2 Table 1, t=1.0",
+    "quantity": "K t^(9/2)",
+    "printed": "1.07038e-4",
+    "fixture_value": "1.07038e-4",
+    "source": {
+      "file": "4.1_predictions/predictions-before-fitting.json",
+      "pointer": "/rows/2/predicted_integrated_loss"
+    },
+    "rust": {
+      "file": "numerics/output/contact/predictions-before-fitting.json",
+      "pointer": "/rows/2/predicted_integrated_loss",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 13,
+    "paper_location": "§4.2 Table 1, t=2.0",
+    "quantity": "K t^(9/2)",
+    "printed": "2.42200e-3",
+    "fixture_value": "2.42200e-3",
+    "source": {
+      "file": "4.1_predictions/predictions-before-fitting.json",
+      "pointer": "/rows/3/predicted_integrated_loss"
+    },
+    "rust": {
+      "file": "numerics/output/contact/predictions-before-fitting.json",
+      "pointer": "/rows/3/predicted_integrated_loss",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 14,
+    "paper_location": "§4.2 Table 1, t=4.0",
+    "quantity": "K t^(9/2)",
+    "printed": "5.48036e-2",
+    "fixture_value": "5.48036e-2",
+    "source": {
+      "file": "4.1_predictions/predictions-before-fitting.json",
+      "pointer": "/rows/4/predicted_integrated_loss"
+    },
+    "rust": {
+      "file": "numerics/output/contact/predictions-before-fitting.json",
+      "pointer": "/rows/4/predicted_integrated_loss",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 15,
+    "paper_location": "§4.2 Table 1, t=8.0",
+    "quantity": "K t^(9/2)",
+    "printed": "1.24006",
+    "fixture_value": "1.24006",
+    "source": {
+      "file": "4.1_predictions/predictions-before-fitting.json",
+      "pointer": "/rows/5/predicted_integrated_loss"
+    },
+    "rust": {
+      "file": "numerics/output/contact/predictions-before-fitting.json",
+      "pointer": "/rows/5/predicted_integrated_loss",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 16,
+    "paper_location": "§4.2 Table 1, t=0.25",
+    "quantity": "E_ref",
+    "printed": "2.09278e-7",
+    "fixture_value": "2.09278e-7",
+    "source": {
+      "file": "4.2_table1/reference_60digit/reference-results.json",
+      "pointer": "/rows/0/reference_integrated_loss"
+    },
+    "rust": {
+      "file": "numerics/output/references/reference-results.json",
+      "pointer": "/rows/0/reference_integrated_loss",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 17,
+    "paper_location": "§4.2 Table 1, t=0.5",
+    "quantity": "E_ref",
+    "printed": "4.74039e-6",
+    "fixture_value": "4.74039e-6",
+    "source": {
+      "file": "4.2_table1/reference_60digit/reference-results.json",
+      "pointer": "/rows/1/reference_integrated_loss"
+    },
+    "rust": {
+      "file": "numerics/output/references/reference-results.json",
+      "pointer": "/rows/1/reference_integrated_loss",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 18,
+    "paper_location": "§4.2 Table 1, t=1.0",
+    "quantity": "E_ref",
+    "printed": "1.07488e-4",
+    "fixture_value": "1.07488e-4",
+    "source": {
+      "file": "4.2_table1/reference_60digit/reference-results.json",
+      "pointer": "/rows/2/reference_integrated_loss"
+    },
+    "rust": {
+      "file": "numerics/output/references/reference-results.json",
+      "pointer": "/rows/2/reference_integrated_loss",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 19,
+    "paper_location": "§4.2 Table 1, t=2.0",
+    "quantity": "E_ref",
+    "printed": "2.44244e-3",
+    "fixture_value": "2.44244e-3",
+    "source": {
+      "file": "4.2_table1/reference_60digit/reference-results.json",
+      "pointer": "/rows/3/reference_integrated_loss"
+    },
+    "rust": {
+      "file": "numerics/output/references/reference-results.json",
+      "pointer": "/rows/3/reference_integrated_loss",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 20,
+    "paper_location": "§4.2 Table 1, t=4.0",
+    "quantity": "E_ref",
+    "printed": "5.57362e-2",
+    "fixture_value": "5.57362e-2",
+    "source": {
+      "file": "4.2_table1/reference_60digit/reference-results.json",
+      "pointer": "/rows/4/reference_integrated_loss"
+    },
+    "rust": {
+      "file": "numerics/output/references/reference-results.json",
+      "pointer": "/rows/4/reference_integrated_loss",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 21,
+    "paper_location": "§4.2 Table 1, t=8.0",
+    "quantity": "E_ref",
+    "printed": "1.28298",
+    "fixture_value": "1.28298",
+    "source": {
+      "file": "4.2_table1/reference_60digit/reference-results.json",
+      "pointer": "/rows/5/reference_integrated_loss"
+    },
+    "rust": {
+      "file": "numerics/output/references/reference-results.json",
+      "pointer": "/rows/5/reference_integrated_loss",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 22,
+    "paper_location": "§4.2 Table 1, t=0.25",
+    "quantity": "law error (%)",
+    "printed": "-0.105",
+    "fixture_value": "-0.105",
+    "source": {
+      "file": "4.2_table1/reference_60digit/reference-results.json",
+      "pointer": "/rows/0/prediction_relative_percent"
+    },
+    "rust": {
+      "file": "numerics/output/references/reference-results.json",
+      "pointer": "/rows/0/prediction_relative_percent",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 23,
+    "paper_location": "§4.2 Table 1, t=0.5",
+    "quantity": "law error (%)",
+    "printed": "-0.209",
+    "fixture_value": "-0.209",
+    "source": {
+      "file": "4.2_table1/reference_60digit/reference-results.json",
+      "pointer": "/rows/1/prediction_relative_percent"
+    },
+    "rust": {
+      "file": "numerics/output/references/reference-results.json",
+      "pointer": "/rows/1/prediction_relative_percent",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 24,
+    "paper_location": "§4.2 Table 1, t=1.0",
+    "quantity": "law error (%)",
+    "printed": "-0.418",
+    "fixture_value": "-0.418",
+    "source": {
+      "file": "4.2_table1/reference_60digit/reference-results.json",
+      "pointer": "/rows/2/prediction_relative_percent"
+    },
+    "rust": {
+      "file": "numerics/output/references/reference-results.json",
+      "pointer": "/rows/2/prediction_relative_percent",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 25,
+    "paper_location": "§4.2 Table 1, t=2.0",
+    "quantity": "law error (%)",
+    "printed": "-0.837",
+    "fixture_value": "-0.837",
+    "source": {
+      "file": "4.2_table1/reference_60digit/reference-results.json",
+      "pointer": "/rows/3/prediction_relative_percent"
+    },
+    "rust": {
+      "file": "numerics/output/references/reference-results.json",
+      "pointer": "/rows/3/prediction_relative_percent",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 26,
+    "paper_location": "§4.2 Table 1, t=4.0",
+    "quantity": "law error (%)",
+    "printed": "-1.673",
+    "fixture_value": "-1.673",
+    "source": {
+      "file": "4.2_table1/reference_60digit/reference-results.json",
+      "pointer": "/rows/4/prediction_relative_percent"
+    },
+    "rust": {
+      "file": "numerics/output/references/reference-results.json",
+      "pointer": "/rows/4/prediction_relative_percent",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 27,
+    "paper_location": "§4.2 Table 1, t=8.0",
+    "quantity": "law error (%)",
+    "printed": "-3.345",
+    "fixture_value": "-3.345",
+    "source": {
+      "file": "4.2_table1/reference_60digit/reference-results.json",
+      "pointer": "/rows/5/prediction_relative_percent"
+    },
+    "rust": {
+      "file": "numerics/output/references/reference-results.json",
+      "pointer": "/rows/5/prediction_relative_percent",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 28,
+    "paper_location": "§4.2 Table 1, t=0.25, n=1025",
+    "quantity": "QP discrepancy (%)",
+    "printed": "3.5317",
+    "fixture_value": "3.5317",
+    "source": {
+      "file": "4.2_table1/qp_refinement/refinement.json",
+      "pointer": "/results/0/reference_difference_percent"
+    },
+    "rust": {
+      "file": "numerics/output/qp_refinement/refinement.json",
+      "pointer": "/results/0/reference_difference_percent",
+      "relation": "agrees at printed precision or within the printed bound"
+    },
+    "note": ""
+  },
+  {
+    "id": 29,
+    "paper_location": "§4.2 Table 1, t=0.25, n=2049",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.22168",
+    "fixture_value": "0.22168",
+    "source": {
+      "file": "4.2_table1/qp_refinement/refinement.json",
+      "pointer": "/results/6/reference_difference_percent"
+    },
+    "rust": {
+      "file": "numerics/output/qp_refinement/refinement.json",
+      "pointer": "/results/6/reference_difference_percent",
+      "relation": "agrees at printed precision or within the printed bound"
+    },
+    "note": ""
+  },
+  {
+    "id": 30,
+    "paper_location": "§4.2 Table 1, t=0.25, n=4097",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.016452",
+    "fixture_value": "0.016452",
+    "source": {
+      "file": "4.2_table1/qp_refinement/refinement.json",
+      "pointer": "/results/12/reference_difference_percent"
+    },
+    "rust": {
+      "file": "numerics/output/qp_refinement/refinement.json",
+      "pointer": "/results/12/reference_difference_percent",
+      "relation": "agrees at printed precision or within the printed bound"
+    },
+    "note": ""
+  },
+  {
+    "id": 31,
+    "paper_location": "§4.2 Table 1, t=0.5, n=1025",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.15507",
+    "fixture_value": "0.15507",
+    "source": {
+      "file": "4.2_table1/qp_refinement/refinement.json",
+      "pointer": "/results/1/reference_difference_percent"
+    },
+    "rust": {
+      "file": "numerics/output/qp_refinement/refinement.json",
+      "pointer": "/results/1/reference_difference_percent",
+      "relation": "agrees at printed precision or within the printed bound"
+    },
+    "note": ""
+  },
+  {
+    "id": 32,
+    "paper_location": "§4.2 Table 1, t=0.5, n=2049",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.010041",
+    "fixture_value": "0.010041",
+    "source": {
+      "file": "4.2_table1/qp_refinement/refinement.json",
+      "pointer": "/results/7/reference_difference_percent"
+    },
+    "rust": {
+      "file": "numerics/output/qp_refinement/refinement.json",
+      "pointer": "/results/7/reference_difference_percent",
+      "relation": "agrees at printed precision or within the printed bound"
+    },
+    "note": ""
+  },
+  {
+    "id": 33,
+    "paper_location": "§4.2 Table 1, t=0.5, n=4097",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.0041294",
+    "fixture_value": "0.0041294",
+    "source": {
+      "file": "4.2_table1/qp_refinement/refinement.json",
+      "pointer": "/results/13/reference_difference_percent"
+    },
+    "rust": {
+      "file": "numerics/output/qp_refinement/refinement.json",
+      "pointer": "/results/13/reference_difference_percent",
+      "relation": "agrees at printed precision or within the printed bound"
+    },
+    "note": ""
+  },
+  {
+    "id": 34,
+    "paper_location": "§4.2 Table 1, t=1.0, n=1025",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.0069453",
+    "fixture_value": "0.0069453",
+    "source": {
+      "file": "4.2_table1/qp_refinement/refinement.json",
+      "pointer": "/results/2/reference_difference_percent"
+    },
+    "rust": {
+      "file": "numerics/output/qp_refinement/refinement.json",
+      "pointer": "/results/2/reference_difference_percent",
+      "relation": "agrees at printed precision or within the printed bound"
+    },
+    "note": ""
+  },
+  {
+    "id": 35,
+    "paper_location": "§4.2 Table 1, t=1.0, n=2049",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.00058571",
+    "fixture_value": "0.00058571",
+    "source": {
+      "file": "4.2_table1/qp_refinement/refinement.json",
+      "pointer": "/results/8/reference_difference_percent"
+    },
+    "rust": {
+      "file": "numerics/output/qp_refinement/refinement.json",
+      "pointer": "/results/8/reference_difference_percent",
+      "relation": "agrees at printed precision or within the printed bound"
+    },
+    "note": ""
+  },
+  {
+    "id": 36,
+    "paper_location": "§4.2 Table 1, t=1.0, n=4097",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.00034319",
+    "fixture_value": "0.00034319",
+    "source": {
+      "file": "4.2_table1/qp_refinement/refinement.json",
+      "pointer": "/results/14/reference_difference_percent"
+    },
+    "rust": {
+      "file": "numerics/output/qp_refinement/refinement.json",
+      "pointer": "/results/14/reference_difference_percent",
+      "relation": "differs; see COMPARISON.md"
+    },
+    "note": ""
+  },
+  {
+    "id": 37,
+    "paper_location": "§4.2 Table 1, t=2.0, n=1025",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.00042124",
+    "fixture_value": "0.00042124",
+    "source": {
+      "file": "4.2_table1/qp_refinement/refinement.json",
+      "pointer": "/results/3/reference_difference_percent"
+    },
+    "rust": {
+      "file": "numerics/output/qp_refinement/refinement.json",
+      "pointer": "/results/3/reference_difference_percent",
+      "relation": "differs; see COMPARISON.md"
+    },
+    "note": ""
+  },
+  {
+    "id": 38,
+    "paper_location": "§4.2 Table 1, t=2.0, n=2049",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.00011283 †",
+    "fixture_value": "0.00011283",
+    "source": {
+      "file": "4.2_table1/qp_refinement/refinement.json",
+      "pointer": "/results/9/reference_difference_percent"
+    },
+    "rust": {
+      "file": "numerics/output/qp_refinement/refinement.json",
+      "pointer": "/results/9/reference_difference_percent",
+      "relation": "differs; see COMPARISON.md"
+    },
+    "note": ""
+  },
+  {
+    "id": 39,
+    "paper_location": "§4.2 Table 1, t=2.0, n=4097",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.00019983 †",
+    "fixture_value": "0.00019983",
+    "source": {
+      "file": "4.2_table1/qp_refinement/refinement.json",
+      "pointer": "/results/15/reference_difference_percent"
+    },
+    "rust": {
+      "file": "numerics/output/qp_refinement/refinement.json",
+      "pointer": "/results/15/reference_difference_percent",
+      "relation": "agrees at printed precision or within the printed bound"
+    },
+    "note": ""
+  },
+  {
+    "id": 40,
+    "paper_location": "§4.2 Table 1, t=4.0, n=1025",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.00014401 †",
+    "fixture_value": "0.00014401",
+    "source": {
+      "file": "4.2_table1/qp_refinement/refinement.json",
+      "pointer": "/results/4/reference_difference_percent"
+    },
+    "rust": {
+      "file": "numerics/output/qp_refinement/refinement.json",
+      "pointer": "/results/4/reference_difference_percent",
+      "relation": "agrees at printed precision or within the printed bound"
+    },
+    "note": ""
+  },
+  {
+    "id": 41,
+    "paper_location": "§4.2 Table 1, t=4.0, n=2049",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.00020338 †",
+    "fixture_value": "0.00020338",
+    "source": {
+      "file": "4.2_table1/qp_refinement/refinement.json",
+      "pointer": "/results/10/reference_difference_percent"
+    },
+    "rust": {
+      "file": "numerics/output/qp_refinement/refinement.json",
+      "pointer": "/results/10/reference_difference_percent",
+      "relation": "agrees at printed precision or within the printed bound"
+    },
+    "note": ""
+  },
+  {
+    "id": 42,
+    "paper_location": "§4.2 Table 1, t=4.0, n=4097",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.00054463 †",
+    "fixture_value": "0.00054463",
+    "source": {
+      "file": "4.2_table1/qp_refinement/refinement.json",
+      "pointer": "/results/16/reference_difference_percent"
+    },
+    "rust": {
+      "file": "numerics/output/qp_refinement/refinement.json",
+      "pointer": "/results/16/reference_difference_percent",
+      "relation": "agrees at printed precision or within the printed bound"
+    },
+    "note": ""
+  },
+  {
+    "id": 43,
+    "paper_location": "§4.2 Table 1, t=8.0, n=1025",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.0012552 †",
+    "fixture_value": "0.0012552",
+    "source": {
+      "file": "4.2_table1/qp_refinement/refinement.json",
+      "pointer": "/results/5/reference_difference_percent"
+    },
+    "rust": {
+      "file": "numerics/output/qp_refinement/refinement.json",
+      "pointer": "/results/5/reference_difference_percent",
+      "relation": "agrees at printed precision or within the printed bound"
+    },
+    "note": ""
+  },
+  {
+    "id": 44,
+    "paper_location": "§4.2 Table 1, t=8.0, n=2049",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.044956 †",
+    "fixture_value": "0.044956",
+    "source": {
+      "file": "4.2_table1/qp_refinement/refinement.json",
+      "pointer": "/results/11/reference_difference_percent"
+    },
+    "rust": {
+      "file": "numerics/output/qp_refinement/refinement.json",
+      "pointer": "/results/11/reference_difference_percent",
+      "relation": "differs; see COMPARISON.md"
+    },
+    "note": ""
+  },
+  {
+    "id": 45,
+    "paper_location": "§4.2 Table 1, t=8.0, n=4097",
+    "quantity": "QP discrepancy (%)",
+    "printed": "0.26355 †",
+    "fixture_value": "0.26355",
+    "source": {
+      "file": "4.2_table1/qp_refinement/refinement.json",
+      "pointer": "/results/17/reference_difference_percent"
+    },
+    "rust": {
+      "file": "numerics/output/qp_refinement/refinement.json",
+      "pointer": "/results/17/reference_difference_percent",
+      "relation": "differs; see COMPARISON.md"
+    },
+    "note": ""
+  },
+  {
+    "id": 46,
+    "paper_location": "§4.2 follow-up, t=8.0, n=8193",
+    "quantity": "t=8, 8193-node discrepancy (%)",
+    "printed": "0.40733",
+    "fixture_value": "0.40733",
+    "source": {
+      "file": "4.2_table1/qp_refinement/refinement-followup.json",
+      "pointer": "/results/0/reference_difference_percent"
+    },
+    "rust": {
+      "file": "numerics/output/qp_refinement/refinement-followup.json",
+      "pointer": "/results/0/reference_difference_percent",
+      "relation": "differs; see COMPARISON.md"
+    },
+    "note": ""
+  },
+  {
+    "id": 47,
+    "paper_location": "§4.2",
+    "quantity": "binary64 vs 60-digit agreement",
+    "printed": "1.16e-11",
+    "fixture_value": "1.16e-11",
+    "source": {
+      "file": "4.2_table1/patch_binary64/patch-validation.json",
+      "pointer": "/results/0/reference_difference_percent",
+      "operation": "absolute value / 100; maximum over the six results"
+    },
+    "rust": {
+      "file": "numerics/output/qp_refinement/patch-validation.json",
+      "pointer": "/maximum_absolute_relative_difference",
+      "relation": "differs; see COMPARISON.md"
+    },
+    "note": ""
+  },
+  {
+    "id": 48,
+    "paper_location": "§4.2 budget inversion",
+    "quantity": "budget 65(0.01)^2",
+    "printed": "0.0065",
+    "fixture_value": "0.0065",
+    "source": {
+      "file": "4.1_contact/FINAL_MATH_CHECKS.json",
+      "pointer": "/rmse_budget_to_integral"
+    },
+    "rust": {
+      "file": "numerics/output/contact/inverse.json",
+      "pointer": "/rmse_budget_to_integral",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 49,
+    "paper_location": "§4.2 budget inversion",
+    "quantity": "t_pred, rho_pred",
+    "printed": "2.4906075488",
+    "fixture_value": "2.4906075488",
+    "source": {
+      "file": "4.1_contact/FINAL_MATH_CHECKS.json",
+      "pointer": "/t_pred_at_budget"
+    },
+    "rust": {
+      "file": "numerics/output/contact/inverse.json",
+      "pointer": "/t_pred_at_budget",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 50,
+    "paper_location": "§4.2 budget inversion",
+    "quantity": "t_pred, rho_pred",
+    "printed": "121.0239531152",
+    "fixture_value": "121.0239531152",
+    "source": {
+      "file": "4.1_contact/FINAL_MATH_CHECKS.json",
+      "pointer": "/rho_pred_at_budget"
+    },
+    "rust": {
+      "file": "numerics/output/contact/inverse.json",
+      "pointer": "/rho_pred_at_budget",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 51,
+    "paper_location": "§4.2",
+    "quantity": "reference RMSE at t_pred",
+    "printed": "0.0100525101",
+    "fixture_value": "0.0100525101",
+    "source": {
+      "file": "4.2_table1/reference_60digit/reference-results.json",
+      "pointer": "/rows/6/reference_RMSE"
+    },
+    "rust": {
+      "file": "numerics/output/references/reference-results.json",
+      "pointer": "/rows/6/reference_RMSE",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 52,
+    "paper_location": "Supplementary timing record, 6 queries, law",
+    "quantity": "medians (ms)",
+    "printed": "0.558",
+    "fixture_value": "0.558",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/0/preparation_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": "Preparation/query columns removed from final Table 2; retained for the original 134-entry inventory."
+  },
+  {
+    "id": 53,
+    "paper_location": "Supplementary timing record, 6 queries, law",
+    "quantity": "medians (ms)",
+    "printed": "0.037",
+    "fixture_value": "0.037",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/0/query_wall_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": "Preparation/query columns removed from final Table 2; retained for the original 134-entry inventory."
+  },
+  {
+    "id": 54,
+    "paper_location": "§4.3 timing paragraph, 6 queries, law",
+    "quantity": "medians (ms)",
+    "printed": "0.582",
+    "fixture_value": "0.582",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/0/total_wall_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": ""
+  },
+  {
+    "id": 55,
+    "paper_location": "Supplementary timing record, 6 queries, patch",
+    "quantity": "medians (ms)",
+    "printed": "1.476",
+    "fixture_value": "1.476",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/1/preparation_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": "Preparation/query columns removed from final Table 2; retained for the original 134-entry inventory."
+  },
+  {
+    "id": 56,
+    "paper_location": "Supplementary timing record, 6 queries, patch",
+    "quantity": "medians (ms)",
+    "printed": "2.346",
+    "fixture_value": "2.346",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/1/query_wall_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": "Preparation/query columns removed from final Table 2; retained for the original 134-entry inventory."
+  },
+  {
+    "id": 57,
+    "paper_location": "§4.3 timing paragraph, 6 queries, patch",
+    "quantity": "medians (ms)",
+    "printed": "3.891",
+    "fixture_value": "3.891",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/1/total_wall_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": ""
+  },
+  {
+    "id": 58,
+    "paper_location": "Supplementary timing record, 6 queries, qp",
+    "quantity": "medians (ms)",
+    "printed": "8.253",
+    "fixture_value": "8.253",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/2/preparation_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": "Preparation/query columns removed from final Table 2; retained for the original 134-entry inventory."
+  },
+  {
+    "id": 59,
+    "paper_location": "Supplementary timing record, 6 queries, qp",
+    "quantity": "medians (ms)",
+    "printed": "341.249",
+    "fixture_value": "341.249",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/2/query_wall_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": "Preparation/query columns removed from final Table 2; retained for the original 134-entry inventory."
+  },
+  {
+    "id": 60,
+    "paper_location": "§4.3 timing paragraph, 6 queries, qp",
+    "quantity": "medians (ms)",
+    "printed": "350.484",
+    "fixture_value": "350.484",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/2/total_wall_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": ""
+  },
+  {
+    "id": 61,
+    "paper_location": "Supplementary timing record, 24 queries, law",
+    "quantity": "medians (ms)",
+    "printed": "0.465",
+    "fixture_value": "0.465",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/3/preparation_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": "Preparation/query columns removed from final Table 2; retained for the original 134-entry inventory."
+  },
+  {
+    "id": 62,
+    "paper_location": "Supplementary timing record, 24 queries, law",
+    "quantity": "medians (ms)",
+    "printed": "0.044",
+    "fixture_value": "0.044",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/3/query_wall_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": "Preparation/query columns removed from final Table 2; retained for the original 134-entry inventory."
+  },
+  {
+    "id": 63,
+    "paper_location": "§4.3 timing paragraph, 24 queries, law",
+    "quantity": "medians (ms)",
+    "printed": "0.513",
+    "fixture_value": "0.513",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/3/total_wall_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": ""
+  },
+  {
+    "id": 64,
+    "paper_location": "Supplementary timing record, 24 queries, patch",
+    "quantity": "medians (ms)",
+    "printed": "1.187",
+    "fixture_value": "1.187",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/4/preparation_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": "Preparation/query columns removed from final Table 2; retained for the original 134-entry inventory."
+  },
+  {
+    "id": 65,
+    "paper_location": "Supplementary timing record, 24 queries, patch",
+    "quantity": "medians (ms)",
+    "printed": "7.911",
+    "fixture_value": "7.911",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/4/query_wall_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": "Preparation/query columns removed from final Table 2; retained for the original 134-entry inventory."
+  },
+  {
+    "id": 66,
+    "paper_location": "§4.3 timing paragraph, 24 queries, patch",
+    "quantity": "medians (ms)",
+    "printed": "9.070",
+    "fixture_value": "9.070",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/4/total_wall_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": ""
+  },
+  {
+    "id": 67,
+    "paper_location": "Supplementary timing record, 24 queries, qp",
+    "quantity": "medians (ms)",
+    "printed": "8.599",
+    "fixture_value": "8.599",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/5/preparation_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": "Preparation/query columns removed from final Table 2; retained for the original 134-entry inventory."
+  },
+  {
+    "id": 68,
+    "paper_location": "Supplementary timing record, 24 queries, qp",
+    "quantity": "medians (ms)",
+    "printed": "1342.498",
+    "fixture_value": "1342.498",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/5/query_wall_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": "Preparation/query columns removed from final Table 2; retained for the original 134-entry inventory."
+  },
+  {
+    "id": 69,
+    "paper_location": "§4.3 timing paragraph, 24 queries, qp",
+    "quantity": "medians (ms)",
+    "printed": "1351.703",
+    "fixture_value": "1351.703",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/5/total_wall_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": ""
+  },
+  {
+    "id": 70,
+    "paper_location": "§4.3 Table 2, 96 queries, law",
+    "quantity": "medians (ms)",
+    "printed": "0.520",
+    "fixture_value": "0.520",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/6/preparation_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": ""
+  },
+  {
+    "id": 71,
+    "paper_location": "§4.3 Table 2, 96 queries, law",
+    "quantity": "medians (ms)",
+    "printed": "0.181",
+    "fixture_value": "0.181",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/6/query_wall_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": ""
+  },
+  {
+    "id": 72,
+    "paper_location": "§4.3 Table 2, 96 queries, law",
+    "quantity": "medians (ms)",
+    "printed": "0.652",
+    "fixture_value": "0.652",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/6/total_wall_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": ""
+  },
+  {
+    "id": 73,
+    "paper_location": "§4.3 Table 2, 96 queries, patch",
+    "quantity": "medians (ms)",
+    "printed": "1.342",
+    "fixture_value": "1.342",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/7/preparation_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": ""
+  },
+  {
+    "id": 74,
+    "paper_location": "§4.3 Table 2, 96 queries, patch",
+    "quantity": "medians (ms)",
+    "printed": "31.830",
+    "fixture_value": "31.830",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/7/query_wall_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": ""
+  },
+  {
+    "id": 75,
+    "paper_location": "§4.3 Table 2, 96 queries, patch",
+    "quantity": "medians (ms)",
+    "printed": "33.017",
+    "fixture_value": "33.017",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/7/total_wall_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": ""
+  },
+  {
+    "id": 76,
+    "paper_location": "§4.3 Table 2, 96 queries, qp",
+    "quantity": "medians (ms)",
+    "printed": "7.445",
+    "fixture_value": "7.445",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/8/preparation_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": ""
+  },
+  {
+    "id": 77,
+    "paper_location": "§4.3 Table 2, 96 queries, qp",
+    "quantity": "medians (ms)",
+    "printed": "5106.117",
+    "fixture_value": "5106.117",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/8/query_wall_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": ""
+  },
+  {
+    "id": 78,
+    "paper_location": "§4.3 Table 2, 96 queries, qp",
+    "quantity": "medians (ms)",
+    "printed": "5114.609",
+    "fixture_value": "5114.609",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/8/total_wall_seconds/median",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": ""
+  },
+  {
+    "id": 79,
+    "paper_location": "§4.3 timing paragraph, 96 queries, law",
+    "quantity": "96-query total ranges (ms)",
+    "printed": "0.432",
+    "fixture_value": "0.432",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/6/total_wall_seconds/minimum",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": ""
+  },
+  {
+    "id": 80,
+    "paper_location": "§4.3 timing paragraph, 96 queries, law",
+    "quantity": "96-query total ranges (ms)",
+    "printed": "1.009",
+    "fixture_value": "1.009",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/6/total_wall_seconds/maximum",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": ""
+  },
+  {
+    "id": 81,
+    "paper_location": "§4.3 timing paragraph, 96 queries, patch",
+    "quantity": "96-query total ranges (ms)",
+    "printed": "31.668",
+    "fixture_value": "31.668",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/7/total_wall_seconds/minimum",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": ""
+  },
+  {
+    "id": 82,
+    "paper_location": "§4.3 timing paragraph, 96 queries, patch",
+    "quantity": "96-query total ranges (ms)",
+    "printed": "34.289",
+    "fixture_value": "34.289",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/7/total_wall_seconds/maximum",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": ""
+  },
+  {
+    "id": 83,
+    "paper_location": "§4.3 timing paragraph, 96 queries, qp",
+    "quantity": "96-query total ranges (ms)",
+    "printed": "5034.882",
+    "fixture_value": "5034.882",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/8/total_wall_seconds/minimum",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": ""
+  },
+  {
+    "id": 84,
+    "paper_location": "§4.3 timing paragraph, 96 queries, qp",
+    "quantity": "96-query total ranges (ms)",
+    "printed": "5226.300",
+    "fixture_value": "5226.300",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/8/total_wall_seconds/maximum",
+      "operation": "multiply seconds by 1000"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": ""
+  },
+  {
+    "id": 85,
+    "paper_location": "§4.3",
+    "quantity": "QP status counts",
+    "printed": "378",
+    "fixture_value": "378",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/2/status_counts/Solved",
+      "operation": "sum /timing/2/status_counts/Solved, /timing/2/status_counts/AlmostSolved, /timing/5/status_counts/Solved, /timing/5/status_counts/AlmostSolved, /timing/8/status_counts/Solved, /timing/8/status_counts/AlmostSolved"
+    },
+    "rust": {
+      "file": "numerics/output/timing/summary.json",
+      "pointer": "/qp_query_count",
+      "relation": "agrees at printed precision or within the printed bound"
+    },
+    "note": ""
+  },
+  {
+    "id": 86,
+    "paper_location": "§4.3",
+    "quantity": "QP status counts",
+    "printed": "177",
+    "fixture_value": "177",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/2/status_counts/Solved",
+      "operation": "sum /timing/2/status_counts/Solved, /timing/5/status_counts/Solved, /timing/8/status_counts/Solved"
+    },
+    "rust": {
+      "file": "numerics/output/timing/summary.json",
+      "pointer": "/qp_status_counts/Solved",
+      "relation": "agrees at printed precision or within the printed bound"
+    },
+    "note": ""
+  },
+  {
+    "id": 87,
+    "paper_location": "§4.3",
+    "quantity": "QP status counts",
+    "printed": "201",
+    "fixture_value": "201",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/2/status_counts/AlmostSolved",
+      "operation": "sum /timing/2/status_counts/AlmostSolved, /timing/5/status_counts/AlmostSolved, /timing/8/status_counts/AlmostSolved"
+    },
+    "rust": {
+      "file": "numerics/output/timing/summary.json",
+      "pointer": "/qp_status_counts/AlmostSolved",
+      "relation": "agrees at printed precision or within the printed bound"
+    },
+    "note": ""
+  },
+  {
+    "id": 88,
+    "paper_location": "§4.3",
+    "quantity": "borderline query",
+    "printed": "2.48938518",
+    "fixture_value": "2.48938518",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/screening/2/disagreements/0/t"
+    },
+    "rust": {
+      "file": "numerics/output/screening/summary.json",
+      "pointer": "/screening/2/disagreements/0/t",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 89,
+    "paper_location": "§4.3",
+    "quantity": "borderline query",
+    "printed": "0.00648566",
+    "fixture_value": "0.00648566",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/screening/2/disagreements/0/predicted_loss"
+    },
+    "rust": {
+      "file": "numerics/output/screening/summary.json",
+      "pointer": "/screening/2/disagreements/0/predicted_loss",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 90,
+    "paper_location": "§4.3",
+    "quantity": "borderline query",
+    "printed": "0.00655391",
+    "fixture_value": "0.00655391",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/screening/2/disagreements/0/fitted_loss"
+    },
+    "rust": {
+      "file": "numerics/output/screening/summary.json",
+      "pointer": "/screening/2/disagreements/0/fitted_loss",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 91,
+    "paper_location": "§4.3",
+    "quantity": "settings, SLSQP calls",
+    "printed": "108",
+    "fixture_value": "108",
+    "source": {
+      "file": "4.3_dispatch/dispatch-summary.json",
+      "pointer": "/full_system_runs"
+    },
+    "rust": {
+      "file": "numerics/output/dispatch/dispatch-summary.json",
+      "pointer": "/full_system_runs",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 92,
+    "paper_location": "§4.3",
+    "quantity": "settings, SLSQP calls",
+    "printed": "3852",
+    "fixture_value": "3852",
+    "source": {
+      "file": "4.3_dispatch/dispatch-summary.json",
+      "pointer": "/local_optimizer_calls"
+    },
+    "rust": {
+      "file": "numerics/output/dispatch/dispatch-summary.json",
+      "pointer": "/local_optimizer_calls",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 93,
+    "paper_location": "§4.3",
+    "quantity": "P1 (MW)",
+    "printed": "75",
+    "fixture_value": "75",
+    "source": {
+      "file": "4.3_dispatch/dispatch-summary.json",
+      "pointer": "/summary/0/all_incumbent_P1",
+      "operation": "range over /summary/*/all_incumbent_P1; all round to 75"
+    },
+    "rust": {
+      "file": "numerics/output/dispatch/dispatch-summary.json",
+      "pointer": "/minimum_best_P1",
+      "relation": "agrees at printed precision or within the printed bound"
+    },
+    "note": ""
+  },
+  {
+    "id": 94,
+    "paper_location": "§4.3",
+    "quantity": "widest correction interval (MW)",
+    "printed": "28.925",
+    "fixture_value": "28.925",
+    "source": {
+      "file": "4.2_table1/reference_60digit/reference-results.json",
+      "pointer": "/rows/5/left"
+    },
+    "rust": {
+      "file": "numerics/output/references/reference-results.json",
+      "pointer": "/rows/5/left",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 95,
+    "paper_location": "§4.3",
+    "quantity": "widest correction interval (MW)",
+    "printed": "65.860",
+    "fixture_value": "65.860",
+    "source": {
+      "file": "4.2_table1/reference_60digit/reference-results.json",
+      "pointer": "/rows/5/right"
+    },
+    "rust": {
+      "file": "numerics/output/references/reference-results.json",
+      "pointer": "/rows/5/right",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 96,
+    "paper_location": "§4.3",
+    "quantity": "max paired objective change",
+    "printed": "3.85e-8",
+    "fixture_value": "3.85e-8",
+    "source": {
+      "file": "4.3_dispatch/dispatch-summary.json",
+      "pointer": "/summary/5/max_paired_abs_J_difference",
+      "operation": "maximum over /summary/*/max_paired_abs_J_difference"
+    },
+    "rust": {
+      "file": "numerics/output/dispatch/dispatch-summary.json",
+      "pointer": "/maximum_paired_original_objective_change",
+      "relation": "agrees at printed precision or within the printed bound"
+    },
+    "note": ""
+  },
+  {
+    "id": 97,
+    "paper_location": "§4.3",
+    "quantity": "max coordinate change",
+    "printed": "< 7.70e-4",
+    "fixture_value": "7.70e-4",
+    "source": {
+      "file": "4.3_dispatch/dispatch-summary.json",
+      "pointer": "/summary/3/max_paired_schedule_change",
+      "operation": "maximum over /summary/*/max_paired_schedule_change"
+    },
+    "rust": {
+      "file": "numerics/output/dispatch/dispatch-summary.json",
+      "pointer": "/maximum_paired_coordinate_change",
+      "relation": "agrees at printed precision or within the printed bound"
+    },
+    "note": ""
+  },
+  {
+    "id": 98,
+    "paper_location": "§4.4 Table 3, polynomial target",
+    "quantity": "loss exponents 17/6, 13/4, 9/2",
+    "printed": "17/6",
+    "fixture_value": "2.8333333333",
+    "source": {
+      "file": "4.4_table3/checks.json",
+      "pointer": "/checks/0/squared_loss_exponent"
+    },
+    "rust": {
+      "file": "numerics/output/table3/checks.json",
+      "pointer": "/checks/0/squared_loss_exponent",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 99,
+    "paper_location": "§4.4 Table 3, cosh target",
+    "quantity": "loss exponents 17/6, 13/4, 9/2",
+    "printed": "13/4",
+    "fixture_value": "3.25",
+    "source": {
+      "file": "4.4_table3/checks.json",
+      "pointer": "/checks/1/squared_loss_exponent"
+    },
+    "rust": {
+      "file": "numerics/output/table3/checks.json",
+      "pointer": "/checks/1/squared_loss_exponent",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 100,
+    "paper_location": "§4.4 composite target, squared loss",
+    "quantity": "loss exponents 17/6, 13/4, 9/2",
+    "printed": "9/2",
+    "fixture_value": "4.5",
+    "source": {
+      "file": "4.4_table3/checks.json",
+      "pointer": "/checks/2/squared_loss_exponent"
+    },
+    "rust": {
+      "file": "numerics/output/table3/checks.json",
+      "pointer": "/checks/2/squared_loss_exponent",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 101,
+    "paper_location": "§4.4",
+    "quantity": "kappa = e, lambda = 3e",
+    "printed": "e",
+    "fixture_value": "2.718281828",
+    "source": {
+      "file": "4.4_table3/checks.json",
+      "pointer": "/checks/2/kappa"
+    },
+    "rust": {
+      "file": "numerics/output/table3/checks.json",
+      "pointer": "/checks/2/kappa",
+      "relation": "exact at printed precision"
+    },
+    "note": "Fixture checks the decimal approximation 2.718281828."
+  },
+  {
+    "id": 102,
+    "paper_location": "§4.4",
+    "quantity": "kappa = e, lambda = 3e",
+    "printed": "3e",
+    "fixture_value": "8.154845485",
+    "source": {
+      "file": "4.4_table3/checks.json",
+      "pointer": "/checks/2/lambda"
+    },
+    "rust": {
+      "file": "numerics/output/table3/checks.json",
+      "pointer": "/checks/2/lambda",
+      "relation": "exact at printed precision"
+    },
+    "note": "Fixture checks the decimal approximation 8.154845485."
+  },
+  {
+    "id": 103,
+    "paper_location": "§4.5 Table 4, cosine",
+    "quantity": "C_D",
+    "printed": "0.211491",
+    "fixture_value": "0.211491",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/cosine/C_disk"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/cosine/C_disk",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 104,
+    "paper_location": "§4.5 Table 4, nested",
+    "quantity": "C_D",
+    "printed": "0.0373868",
+    "fixture_value": "0.0373868",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/nested/C_disk"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/nested/C_disk",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 105,
+    "paper_location": "§4.5 Table 4, fourfold",
+    "quantity": "C_D",
+    "printed": "341.726",
+    "fixture_value": "341.726",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/fourfold/C_disk"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/fourfold/C_disk",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 106,
+    "paper_location": "§4.5 Table 4, twoharmonic",
+    "quantity": "C_D",
+    "printed": "115175",
+    "fixture_value": "115175",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/twoharmonic/C_disk"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/twoharmonic/C_disk",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 107,
+    "paper_location": "§4.5 Table 4, cosine, budget 0.000001",
+    "quantity": "parameter error (%)",
+    "printed": "-0.963",
+    "fixture_value": "-0.963",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/cosine/budgets/0/relative_deviation_percent"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/cosine/budgets/0/relative_deviation_percent",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 108,
+    "paper_location": "§4.5 Table 4, cosine, budget 1E-8",
+    "quantity": "parameter error (%)",
+    "printed": "-0.356",
+    "fixture_value": "-0.356",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/cosine/budgets/1/relative_deviation_percent"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/cosine/budgets/1/relative_deviation_percent",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 109,
+    "paper_location": "§4.5 Table 4, cosine, budget 1E-10",
+    "quantity": "parameter error (%)",
+    "printed": "-0.129",
+    "fixture_value": "-0.129",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/cosine/budgets/2/relative_deviation_percent"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/cosine/budgets/2/relative_deviation_percent",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 110,
+    "paper_location": "§4.5 Table 4, nested, budget 0.000001",
+    "quantity": "parameter error (%)",
+    "printed": "+0.332",
+    "fixture_value": "0.332",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/nested/budgets/0/relative_deviation_percent"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/nested/budgets/0/relative_deviation_percent",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 111,
+    "paper_location": "§4.5 Table 4, nested, budget 1E-8",
+    "quantity": "parameter error (%)",
+    "printed": "+0.100",
+    "fixture_value": "0.100",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/nested/budgets/1/relative_deviation_percent"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/nested/budgets/1/relative_deviation_percent",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 112,
+    "paper_location": "§4.5 Table 4, nested, budget 1E-10",
+    "quantity": "parameter error (%)",
+    "printed": "+0.033",
+    "fixture_value": "0.033",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/nested/budgets/2/relative_deviation_percent"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/nested/budgets/2/relative_deviation_percent",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 113,
+    "paper_location": "§4.5 Table 4, fourfold, budget 0.000001",
+    "quantity": "parameter error (%)",
+    "printed": "-7.385",
+    "fixture_value": "-7.385",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/fourfold/budgets/0/relative_deviation_percent"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/fourfold/budgets/0/relative_deviation_percent",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 114,
+    "paper_location": "§4.5 Table 4, fourfold, budget 1E-8",
+    "quantity": "parameter error (%)",
+    "printed": "-2.725",
+    "fixture_value": "-2.725",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/fourfold/budgets/1/relative_deviation_percent"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/fourfold/budgets/1/relative_deviation_percent",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 115,
+    "paper_location": "§4.5 Table 4, fourfold, budget 1E-10",
+    "quantity": "parameter error (%)",
+    "printed": "-0.988",
+    "fixture_value": "-0.988",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/fourfold/budgets/2/relative_deviation_percent"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/fourfold/budgets/2/relative_deviation_percent",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 116,
+    "paper_location": "§4.5 Table 4, twoharmonic, budget 0.000001",
+    "quantity": "parameter error (%)",
+    "printed": "-25.191",
+    "fixture_value": "-25.191",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/twoharmonic/budgets/0/relative_deviation_percent"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/twoharmonic/budgets/0/relative_deviation_percent",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 117,
+    "paper_location": "§4.5 Table 4, twoharmonic, budget 1E-8",
+    "quantity": "parameter error (%)",
+    "printed": "-10.030",
+    "fixture_value": "-10.030",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/twoharmonic/budgets/1/relative_deviation_percent"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/twoharmonic/budgets/1/relative_deviation_percent",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 118,
+    "paper_location": "§4.5 Table 4, twoharmonic, budget 1E-10",
+    "quantity": "parameter error (%)",
+    "printed": "-3.740",
+    "fixture_value": "-3.740",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/twoharmonic/budgets/2/relative_deviation_percent"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/twoharmonic/budgets/2/relative_deviation_percent",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 119,
+    "paper_location": "§4.5 Table 4, cosine, QP budget",
+    "quantity": "QP loss / budget (%)",
+    "printed": "98.415 †",
+    "fixture_value": "98.415",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/cosine/qp_budget/loss_over_budget",
+      "operation": "multiply by 100"
+    },
+    "rust": {
+      "file": "numerics/output/angular/table4.json",
+      "pointer": "/rows/0/qp_at_budget_1e8/corrected_loss_over_budget_percent",
+      "relation": "agrees at printed precision or within the printed bound"
+    },
+    "note": ""
+  },
+  {
+    "id": 120,
+    "paper_location": "§4.5 Table 4, nested, QP budget",
+    "quantity": "QP loss / budget (%)",
+    "printed": "100.453 †",
+    "fixture_value": "100.453",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/nested/qp_budget/loss_over_budget",
+      "operation": "multiply by 100"
+    },
+    "rust": {
+      "file": "numerics/output/angular/table4.json",
+      "pointer": "/rows/1/qp_at_budget_1e8/corrected_loss_over_budget_percent",
+      "relation": "agrees at printed precision or within the printed bound"
+    },
+    "note": ""
+  },
+  {
+    "id": 121,
+    "paper_location": "§4.5 Table 4, fourfold, QP budget",
+    "quantity": "QP loss / budget (%)",
+    "printed": "88.602",
+    "fixture_value": "88.602",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/fourfold/qp_budget/loss_over_budget",
+      "operation": "multiply by 100"
+    },
+    "rust": {
+      "file": "numerics/output/angular/table4.json",
+      "pointer": "/rows/2/qp_at_budget_1e8/corrected_loss_over_budget_percent",
+      "relation": "agrees at printed precision or within the printed bound"
+    },
+    "note": ""
+  },
+  {
+    "id": 122,
+    "paper_location": "§4.5 Table 4, twoharmonic, QP budget",
+    "quantity": "QP loss / budget (%)",
+    "printed": "64.903",
+    "fixture_value": "64.903",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/twoharmonic/qp_budget/loss_over_budget",
+      "operation": "multiply by 100"
+    },
+    "rust": {
+      "file": "numerics/output/angular/table4.json",
+      "pointer": "/rows/3/qp_at_budget_1e8/corrected_loss_over_budget_percent",
+      "relation": "agrees at printed precision or within the printed bound"
+    },
+    "note": ""
+  },
+  {
+    "id": 123,
+    "paper_location": "§4.5",
+    "quantity": "contact data (n, kappa, lambda)",
+    "printed": "15",
+    "fixture_value": "15",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/fourfold/kappa"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/fourfold/kappa",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 124,
+    "paper_location": "§4.5",
+    "quantity": "contact data (n, kappa, lambda)",
+    "printed": "8",
+    "fixture_value": "8",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/fourfold/lambda"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/fourfold/lambda",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 125,
+    "paper_location": "§4.5",
+    "quantity": "contact data (n, kappa, lambda)",
+    "printed": "143",
+    "fixture_value": "143",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/twoharmonic/kappa"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/twoharmonic/kappa",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 126,
+    "paper_location": "§4.5",
+    "quantity": "contact data (n, kappa, lambda)",
+    "printed": "53.1",
+    "fixture_value": "53.1",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/twoharmonic/lambda"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/twoharmonic/lambda",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 127,
+    "paper_location": "§4.5",
+    "quantity": "checked ranges of t",
+    "printed": "0.1",
+    "fixture_value": "0.1",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/nested/analytic_reference_range/1"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/nested/reference_valid_t_interval/1",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 128,
+    "paper_location": "§4.5",
+    "quantity": "checked ranges of t",
+    "printed": "0.02",
+    "fixture_value": "0.02",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/fourfold/analytic_reference_range/1"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/fourfold/reference_valid_t_interval/1",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 129,
+    "paper_location": "§4.5",
+    "quantity": "checked ranges of t",
+    "printed": "0.0048",
+    "fixture_value": "0.0048",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/twoharmonic/analytic_reference_range/1"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/twoharmonic/reference_valid_t_interval/1",
+      "relation": "exact at printed precision"
+    },
+    "note": ""
+  },
+  {
+    "id": 130,
+    "paper_location": "§4.5",
+    "quantity": "2048-to-4096 change, corrected-loss difference",
+    "printed": "< 7.4e-5",
+    "fixture_value": "7.4e-5",
+    "source": {
+      "file": "4.5_table4/three_added_families/qp_baseline/all_results.json",
+      "pointer": "/mesh_comparisons/9/last_mesh_relative_change",
+      "operation": "maximum of multiplier=1 rows in /mesh_comparisons"
+    },
+    "rust": {
+      "file": "numerics/output/angular/table4.json",
+      "pointer": "/max_added_budget_2048_to_4096_relative_change",
+      "relation": "agrees at printed precision or within the printed bound"
+    },
+    "note": ""
+  },
+  {
+    "id": 131,
+    "paper_location": "§4.5",
+    "quantity": "2048-to-4096 change, corrected-loss difference",
+    "printed": "< 7.7e-6",
+    "fixture_value": "7.7e-6",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/max_added_qp_relative_error"
+    },
+    "rust": {
+      "file": "numerics/output/angular/table4.json",
+      "pointer": "/max_added_qp_corrected_relative_error",
+      "relation": "agrees at printed precision or within the printed bound"
+    },
+    "note": ""
+  },
+  {
+    "id": 132,
+    "paper_location": "§4.2",
+    "quantity": "39 interior dual-potential samples (loop j = 1..39)",
+    "printed": "39",
+    "fixture_value": "39",
+    "source": {
+      "file": "4.2_table1/reference_60digit/reference-results.json",
+      "pointer": "/rows/0/minimum_sampled_dual"
+    },
+    "rust": {
+      "file": "numerics/output/references/reference-results.json",
+      "pointer": "/rows/0/dual_sample_count",
+      "relation": "exact at printed precision"
+    },
+    "note": "Protocol count, not a stored result field. The original JSON retains the minimum only. The original reference routine loops over j=1..39; its source digest is in numerics/data/SOURCE_MANIFEST.json. Rust writes the count explicitly."
+  },
+  {
+    "id": 133,
+    "paper_location": "§4.5",
+    "quantity": "exact loss 2*pi*t^2/19 in the span {1, cos 2theta}",
+    "printed": "2πt²/19",
+    "fixture_value": "true",
+    "source": {
+      "file": "4.1_contact/MATH_CHECKS.json",
+      "pointer": "/angular_span_integrated_coefficient",
+      "operation": "multiply by t²"
+    },
+    "rust": {
+      "file": "numerics/output/angular/representation.json",
+      "pointer": "/exact_span_loss_numerical_check_passed",
+      "relation": "identity checked numerically; exact formula is in the paper"
+    },
+    "note": "The original fixture stores true for an identity check; the paper prints the exact formula."
+  },
+  {
+    "id": "A1",
+    "paper_location": "§4.3 timing paragraph",
+    "quantity": "median total difference",
+    "printed": "about 32 ms",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/timing/7/total_wall_seconds/median",
+      "operation": "1000 × (/timing/7/total_wall_seconds/median − /timing/6/total_wall_seconds/median) = 32.3646 ms"
+    },
+    "rust": {
+      "relation": "timing, not reproduced"
+    },
+    "note": ""
+  },
+  {
+    "id": "A2",
+    "paper_location": "§4.3 screening",
+    "quantity": "matching classifications",
+    "printed": "6 of 6",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/screening/0/law_patch_disagreement_count",
+      "operation": "6 minus disagreement count"
+    },
+    "rust": {
+      "file": "numerics/output/screening/summary.json",
+      "pointer": "/screening/0/law_patch_agreement_count",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": ""
+  },
+  {
+    "id": "A3",
+    "paper_location": "§4.3 screening",
+    "quantity": "matching classifications",
+    "printed": "24 of 24",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/screening/1/law_patch_disagreement_count",
+      "operation": "24 minus disagreement count"
+    },
+    "rust": {
+      "file": "numerics/output/screening/summary.json",
+      "pointer": "/screening/1/law_patch_agreement_count",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": ""
+  },
+  {
+    "id": "A4",
+    "paper_location": "§4.3 screening",
+    "quantity": "matching classifications",
+    "printed": "95 of 96",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/screening/2/law_patch_disagreement_count",
+      "operation": "96 minus disagreement count"
+    },
+    "rust": {
+      "file": "numerics/output/screening/summary.json",
+      "pointer": "/screening/2/law_patch_agreement_count",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": ""
+  },
+  {
+    "id": "A5",
+    "paper_location": "§4.3 selective fitting",
+    "quantity": "relative error allowance",
+    "printed": "0.035",
+    "source": {
+      "file": "4.3_timing_screening/summary.json",
+      "pointer": "/screening/2/law_relative_error_percent_range"
+    },
+    "rust": {
+      "file": "numerics/output/screening/summary.json",
+      "pointer": "/delta",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": "Analyst-selected setting; the archived error range supports the choice but does not store delta."
+  },
+  {
+    "id": "A6",
+    "paper_location": "§4.3 selective fitting",
+    "quantity": "queries selected for fitting",
+    "printed": "1",
+    "source": {
+      "file": "4.3_timing_screening/timing-queries.json",
+      "pointer": "",
+      "operation": "For repetition=0, method=law, count=96, count queries whose [loss/1.035, loss/0.965] contains 0.0065"
+    },
+    "rust": {
+      "file": "numerics/output/screening/summary.json",
+      "pointer": "/screening/2/selective_fit_count",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": ""
+  },
+  {
+    "id": "A7",
+    "paper_location": "§4.3 selective fitting",
+    "quantity": "remaining classifications",
+    "printed": "95 of 96",
+    "source": {
+      "file": "4.3_timing_screening/timing-queries.json",
+      "pointer": "",
+      "operation": "96 minus the selective count above; compare the other law decisions with method=patch at matching indices"
+    },
+    "rust": {
+      "file": "numerics/output/screening/summary.json",
+      "pointer": "/screening/2/prediction_only_count",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": ""
+  },
+  {
+    "id": "A8",
+    "paper_location": "§4.2 inverse prediction",
+    "quantity": "RMSE budget excess",
+    "printed": "0.5251%",
+    "source": {
+      "file": "4.2_table1/reference_60digit/reference-results.json",
+      "pointer": "/rows/6/reference_RMSE",
+      "operation": "100 × (value / 0.01 − 1)"
+    },
+    "rust": {
+      "file": "numerics/output/references/reference-results.json",
+      "pointer": "/rows/6/reference_RMSE",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": ""
+  },
+  {
+    "id": "A9",
+    "paper_location": "§4.2 empirical error relation",
+    "quantity": "error slope",
+    "printed": "−0.418",
+    "source": {
+      "file": "4.2_table1/reference_60digit/reference-results.json",
+      "pointer": "/rows/2/prediction_relative_percent"
+    },
+    "rust": {
+      "file": "numerics/output/references/reference-results.json",
+      "pointer": "/rows/2/prediction_relative_percent",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": "Approximate error-per-t relation across the six reference rows; the listed row has t=1."
+  },
+  {
+    "id": "A10",
+    "paper_location": "§4.2 empirical error relation",
+    "quantity": "displacement at 1% error",
+    "printed": "2.39",
+    "source": {
+      "file": "4.2_table1/reference_60digit/reference-results.json",
+      "pointer": "/rows/2/prediction_relative_percent",
+      "operation": "1 / 0.418, using the printed approximate slope"
+    },
+    "rust": {
+      "file": "numerics/output/references/reference-results.json",
+      "pointer": "/rows/2/prediction_relative_percent",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": ""
+  },
+  {
+    "id": "A11",
+    "paper_location": "§4.2 empirical error relation",
+    "quantity": "displacement at 0.5% error",
+    "printed": "1.19",
+    "source": {
+      "file": "4.2_table1/reference_60digit/reference-results.json",
+      "pointer": "/rows/2/prediction_relative_percent",
+      "operation": "0.5 / 0.418, using the printed approximate slope"
+    },
+    "rust": {
+      "file": "numerics/output/references/reference-results.json",
+      "pointer": "/rows/2/prediction_relative_percent",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": ""
+  },
+  {
+    "id": "A12",
+    "paper_location": "§4.2 Table 1 and protocol",
+    "quantity": "six preference displacements",
+    "printed": "0.25, 0.5, 1, 2, 4, 8",
+    "source": {
+      "file": "4.2_table1/reference_60digit/reference-results.json",
+      "pointer": "/rows",
+      "operation": "t in rows 0 through 5"
+    },
+    "rust": {
+      "file": "numerics/output/references/reference-results.json",
+      "pointer": "/rows",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": ""
+  },
+  {
+    "id": "A13",
+    "paper_location": "§4.2 Table 1 and protocol",
+    "quantity": "node counts",
+    "printed": "1025, 2049, 4097; follow-up 8193",
+    "source": {
+      "file": "4.2_table1/qp_refinement/refinement.json",
+      "pointer": "/results",
+      "operation": "distinct n; follow-up n is /results/0/n in refinement-followup.json"
+    },
+    "rust": {
+      "file": "numerics/output/qp_refinement/refinement.json",
+      "pointer": "/results",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": ""
+  },
+  {
+    "id": "A14",
+    "paper_location": "§4.2 QP feasibility",
+    "quantity": "corrected Table 1 fits",
+    "printed": "18",
+    "source": {
+      "file": "4.2_table1/qp_refinement/refinement.json",
+      "pointer": "/results",
+      "operation": "count; every /post_lift_feasible is true"
+    },
+    "rust": {
+      "file": "numerics/output/qp_refinement/refinement.json",
+      "pointer": "/results",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": ""
+  },
+  {
+    "id": "A15",
+    "paper_location": "§4.2 refinement paragraph",
+    "quantity": "coarse-grid discrepancy at t=8",
+    "printed": "0.00126%",
+    "source": {
+      "file": "4.2_table1/qp_refinement/refinement.json",
+      "pointer": "/results/5/reference_difference_percent"
+    },
+    "rust": {
+      "file": "numerics/output/qp_refinement/refinement.json",
+      "pointer": "/results/5/reference_difference_percent",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": ""
+  },
+  {
+    "id": "A16",
+    "paper_location": "§4.5 contact data",
+    "quantity": "fourfold contact count",
+    "printed": "4",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/fourfold/contacts"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/fourfold/contacts",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": ""
+  },
+  {
+    "id": "A17",
+    "paper_location": "§4.5 contact data",
+    "quantity": "twoharmonic contact count",
+    "printed": "6",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/twoharmonic/contacts"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/twoharmonic/contacts",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": ""
+  },
+  {
+    "id": "A18",
+    "paper_location": "§4.4 other loss powers",
+    "quantity": "loss exponent",
+    "printed": "13/2",
+    "source": {
+      "file": "4.1_contact/MATH_CHECKS.json",
+      "pointer": "/varied_exponents/m=1,p=3"
+    },
+    "rust": {
+      "file": "numerics/output/table3/checks.json",
+      "pointer": "/checks/2/other_losses/0/exponent",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": ""
+  },
+  {
+    "id": "A19",
+    "paper_location": "§4.4 other loss powers",
+    "quantity": "loss exponent",
+    "printed": "7/2",
+    "source": {
+      "file": "4.1_contact/MATH_CHECKS.json",
+      "pointer": "/varied_exponents/m=1,p=3~12"
+    },
+    "rust": {
+      "file": "numerics/output/table3/checks.json",
+      "pointer": "/checks/2/other_losses/1/exponent",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": ""
+  },
+  {
+    "id": "A20",
+    "paper_location": "§4.5 failed angular QPs",
+    "quantity": "failed runs",
+    "printed": "6",
+    "source": {
+      "file": "4.5_table4/exponential_cosine/qp_baseline/all_results.json",
+      "pointer": "/metadata/status_counts/DualInfeasible",
+      "operation": "count status=DualInfeasible for family=cosine"
+    },
+    "rust": {
+      "file": "numerics/output/angular/qp_results.json",
+      "pointer": "/results",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": ""
+  },
+  {
+    "id": "A21",
+    "paper_location": "§4.4 Table 3, exponential target",
+    "quantity": "squared-loss exponent",
+    "printed": "9/2",
+    "source": {
+      "file": "4.1_contact/MATH_CHECKS.json",
+      "pointer": "/varied_exponents/m=1,p=2"
+    },
+    "rust": {
+      "file": "numerics/output/table3/checks.json",
+      "pointer": "/table3_rows/0/squared_loss_exponent",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": "The original arithmetic check verifies this exponent; Rust additionally checks the exponential interval target itself."
+  },
+  {
+    "id": "A22",
+    "paper_location": "§4.4 Table 3, row 1",
+    "quantity": "leading coefficient",
+    "printed": "80√5/567",
+    "source": {
+      "file": "4.1_contact/MATH_CHECKS.json",
+      "pointer": "/model_E12_div_sqrt_5_over_3",
+      "operation": "(1280/5103) × √(5/3) × 9√3/16"
+    },
+    "rust": {
+      "file": "numerics/output/table3/checks.json",
+      "pointer": "/table3_rows/0/full_leading_coefficient",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": "Exact symbolic expression from the paper, supported by the listed arithmetic/contact data; the original JSON does not store this complete coefficient as a separate result."
+  },
+  {
+    "id": "A23",
+    "paper_location": "§4.4 Table 3, row 2",
+    "quantity": "leading coefficient",
+    "printed": "(7^(5/6)/64) E_(3,2)",
+    "source": {
+      "file": "4.4_table3/checks.json",
+      "pointer": "/checks/0",
+      "operation": "Use m=3, kappa=1 and lambda=1 in the paper’s leading-coefficient formula"
+    },
+    "rust": {
+      "file": "numerics/output/table3/checks.json",
+      "pointer": "/table3_rows/1/full_leading_coefficient",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": "Exact symbolic expression from the paper, supported by the listed arithmetic/contact data; the original JSON does not store this complete coefficient as a separate result."
+  },
+  {
+    "id": "A24",
+    "paper_location": "§4.4 Table 3, row 3",
+    "quantity": "leading coefficient",
+    "printed": "(10/3) 120^(1/4) E_(2,2)",
+    "source": {
+      "file": "4.4_table3/checks.json",
+      "pointer": "/checks/1",
+      "operation": "Use m=2, kappa=1 and exact lambda=1/24 in the paper’s leading-coefficient formula"
+    },
+    "rust": {
+      "file": "numerics/output/table3/checks.json",
+      "pointer": "/table3_rows/2/full_leading_coefficient",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": "Exact symbolic expression from the paper, supported by the listed arithmetic/contact data; the original JSON does not store this complete coefficient as a separate result."
+  },
+  {
+    "id": "A25",
+    "paper_location": "§4.2 budget inversion",
+    "quantity": "analyst-selected RMSE budget",
+    "printed": "0.01",
+    "source": {
+      "file": "4.1_predictions/predictions-before-fitting.json",
+      "pointer": "/demonstration_budget/RMSE_dollars"
+    },
+    "rust": {
+      "file": "numerics/output/references/reference-results.json",
+      "pointer": "/demonstration_budget/RMSE_dollars",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": ""
+  },
+  {
+    "id": "A26",
+    "paper_location": "§4.1 and §4.2",
+    "quantity": "power interval and its length",
+    "printed": "[10,75]; 65",
+    "source": {
+      "file": "4.2_table1/reference_60digit/reference-results.json",
+      "pointer": "/domain_MW",
+      "operation": "75 − 10 = 65"
+    },
+    "rust": {
+      "file": "numerics/output/references/reference-results.json",
+      "pointer": "/domain_MW",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": ""
+  },
+  {
+    "id": "A27",
+    "paper_location": "§4.5 Table 4",
+    "quantity": "budget",
+    "printed": "1e-6",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/cosine/budgets/0/epsilon"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/cosine/budgets/0/epsilon",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": ""
+  },
+  {
+    "id": "A28",
+    "paper_location": "§4.5 Table 4",
+    "quantity": "budget",
+    "printed": "1e-8",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/cosine/budgets/1/epsilon"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/cosine/budgets/1/epsilon",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": ""
+  },
+  {
+    "id": "A29",
+    "paper_location": "§4.5 Table 4",
+    "quantity": "budget",
+    "printed": "1e-10",
+    "source": {
+      "file": "4.5_table4/paper_comparison_data.json",
+      "pointer": "/families/cosine/budgets/2/epsilon"
+    },
+    "rust": {
+      "file": "numerics/output/angular/references.json",
+      "pointer": "/raw/90/cosine/budgets/2/epsilon",
+      "relation": "computed value or declared protocol setting"
+    },
+    "note": ""
+  },
+  {
+    "id": "F1",
+    "paper_location": "Figure 1",
+    "quantity": "plotted curve coordinates",
+    "printed": "curves",
+    "source": {
+      "file": "figure1/target_curves.csv",
+      "csv": "all data rows; columns P_MW,C,R,f_t0,f_t2,f_t8,q_t0,q_t2,q_t8"
+    },
+    "rust": {
+      "file": "numerics/output/figure1/target_curves.json",
+      "pointer": "",
+      "relation": "binary64 agreement; see COMPARISON.md"
+    },
+    "note": "CSV data rows are 1-based after the header."
+  },
+  {
+    "id": "F2",
+    "paper_location": "Figure 1",
+    "quantity": "plotted curve coordinates",
+    "printed": "curves",
+    "source": {
+      "file": "figure1/curvature_zoom_curves.csv",
+      "csv": "all data rows; columns P_MW,q_t0,q_t2,q_t8"
+    },
+    "rust": {
+      "file": "numerics/output/figure1/curvature_zoom_curves.json",
+      "pointer": "",
+      "relation": "binary64 agreement; see COMPARISON.md"
+    },
+    "note": "CSV data rows are 1-based after the header."
+  }
+]

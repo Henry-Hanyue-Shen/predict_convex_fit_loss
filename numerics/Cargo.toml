@@ -1,0 +1,13 @@
+[workspace]
+members = ["crates/predict-convex-fit-loss"]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+rust-version = "1.94.1"
+version = "0.1.0"
+
+[profile.release]
+codegen-units = 1
+lto = "thin"
+

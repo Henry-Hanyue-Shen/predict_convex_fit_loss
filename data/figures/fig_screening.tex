@@ -1,0 +1,41 @@
+\documentclass[border=4pt]{standalone}
+\input{figure_style.tex}
+\begin{document}
+\begin{tikzpicture}
+\FigureTitle{Budget screening --- \S4.3}
+\begin{axis}[panel,title={(a) All \ScreeningCount\ queries},xmode=log,ymode=log,
+  xlabel={Predicted loss (integral units)},ylabel={Fitted loss (integral units)},
+  xmin=\ScreeningMin,xmax=\ScreeningMax,ymin=\ScreeningMin,ymax=\ScreeningMax,
+  xtick={0.000001,0.001,1},ytick={0.000001,0.001,1}]
+\draw[black,thin] (axis cs:\ScreeningMin,\ScreeningMin) -- (axis cs:\ScreeningMax,\ScreeningMax);
+\draw[black,dashed] (axis cs:\LossBudget,\ScreeningMin) -- (axis cs:\LossBudget,\ScreeningMax);
+\draw[black,dashed] (axis cs:\ScreeningMin,\LossBudget) -- (axis cs:\ScreeningMax,\LossBudget);
+\addplot[only marks,mark=o,mark size=1.9pt,mark options={fill=white}]
+  table[col sep=comma,x=predicted_loss,y=fitted_loss]{csv/screening.csv};
+\addplot[only marks,mark=diamond*,mark size=3.5pt]
+  table[col sep=comma,x=disagreement_predicted,y=disagreement_fitted]{csv/screening.csv};
+\end{axis}
+\begin{axis}[right panel,title={(b) Budget neighborhood},
+  xlabel={Predicted loss (integral units)},ylabel={Fitted loss (integral units)},
+  xmin=\ScreeningZoomMin,xmax=\ScreeningZoomMax,ymin=\ScreeningZoomMin,ymax=\ScreeningZoomMax,
+  restrict x to domain=\ScreeningZoomMin:\ScreeningZoomMax,
+  restrict y to domain=\ScreeningZoomMin:\ScreeningZoomMax,
+  xtick={0.005,0.0065,0.008},ytick={0.005,0.0065,0.008},
+  xticklabel style={/pgf/number format/fixed,/pgf/number format/precision=4},
+  yticklabel style={/pgf/number format/fixed,/pgf/number format/precision=4}]
+\draw[black,thin] (axis cs:\ScreeningZoomMin,\ScreeningZoomMin) -- (axis cs:\ScreeningZoomMax,\ScreeningZoomMax);
+\draw[black,dashed] (axis cs:\LossBudget,\ScreeningZoomMin) -- (axis cs:\LossBudget,\ScreeningZoomMax);
+\draw[black,dashed] (axis cs:\ScreeningZoomMin,\LossBudget) -- (axis cs:\ScreeningZoomMax,\LossBudget);
+\addplot[only marks,mark=o,mark size=2.7pt,mark options={fill=white}]
+  table[col sep=comma,x=predicted_loss,y=fitted_loss]{csv/screening.csv};
+\addplot[only marks,mark=diamond*,mark size=4pt]
+  table[col sep=comma,x=disagreement_predicted,y=disagreement_fitted]{csv/screening.csv};
+\node[anchor=north west,align=left,fill=white,font=\small,inner sep=3pt]
+  at (rel axis cs:0.025,0.98) {Single disagreement\\$t=\DisagreementT$};
+\draw[-{Stealth[length=2mm]},black] (rel axis cs:0.35,0.82) -- (axis cs:\LossBudget,\LossBudget);
+\end{axis}
+\FigureFooter{Dashed lines mark budget $\LossBudget$; solid lines mark equal losses.\\
+Units are cost units$^2\cdot$megawatts. The archive lacks allowance $\delta$, so no $\delta$ band is shown.}
+\FigureBounds
+\end{tikzpicture}
+\end{document}

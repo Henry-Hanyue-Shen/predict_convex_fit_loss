@@ -1,0 +1,4 @@
+/target/
+/logs/
+/output/*
+!/output/VERIFY_REPORT.md

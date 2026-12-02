@@ -1,0 +1,38 @@
+\documentclass[border=4pt]{standalone}
+\input{figure_style.tex}
+\begin{document}
+\begin{tikzpicture}
+\FigureTitle{Figure 1 / \S4.1 --- Cost--emission objective and curvature}
+\begin{axis}[panel,title={(a) Objective},xmin=10,xmax=75,ymin=0,ymax=800,
+  xtick={10,25,50,75},ytick={0,200,400,600,800},
+  xlabel={Power $P$ (megawatts)},ylabel={$f_{\rho_*-t}(P)$ (cost units)},
+  legend pos=north west]
+\addplot[series a,mark=o,mark repeat=20,mark options={solid,fill=white}]
+  table[col sep=comma,x=objective_P_MW,y=objective_f_t0]{csv/figure1.csv};
+\addlegendentry{$t=0$}
+\addplot[series b,mark=square,mark repeat=20,mark phase=7,mark options={solid,fill=white}]
+  table[col sep=comma,x=objective_P_MW,y=objective_f_t2]{csv/figure1.csv};
+\addlegendentry{$t=\DisplacementD$}
+\addplot[series c,mark=triangle,mark repeat=20,mark phase=14,mark options={solid,fill=white}]
+  table[col sep=comma,x=objective_P_MW,y=objective_f_t8]{csv/figure1.csv};
+\addlegendentry{$t=\DisplacementF$}
+\end{axis}
+\begin{axis}[right panel,title={(b) Curvature near contact},
+  xlabel={Power $P$ (megawatts)},
+  ylabel={$f''_{\rho_*-t}$ (cost units / megawatt$^2$)},
+  xtick={25,35,45,55,65},yticklabel style={/pgf/number format/fixed},
+  extra y ticks={0},extra y tick labels={0}]
+\addplot[series a,mark=o,mark repeat=24,mark options={solid,fill=white}]
+  table[col sep=comma,x=curvature_P_MW,y=curvature_q_t0]{csv/figure1.csv};
+\addplot[series b,mark=square,mark repeat=24,mark phase=9,mark options={solid,fill=white}]
+  table[col sep=comma,x=curvature_P_MW,y=curvature_q_t2]{csv/figure1.csv};
+\addplot[series c,mark=triangle,mark repeat=24,mark phase=17,mark options={solid,fill=white}]
+  table[col sep=comma,x=curvature_P_MW,y=curvature_q_t8]{csv/figure1.csv};
+\draw[black,thin] (axis cs:25,0) -- (axis cs:70,0);
+\draw[black,dashed] (axis cs:\ContactPower,0) -- (axis cs:\ContactPower,-0.012);
+\node[anchor=north,font=\small,fill=white,inner sep=1pt] at (axis cs:\ContactPower,-0.012) {$P_*$};
+\end{axis}
+\FigureFooter{Lines retain every archived coordinate; symbols identify regularly spaced grid points.}
+\FigureBounds
+\end{tikzpicture}
+\end{document}

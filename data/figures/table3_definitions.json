@@ -1,0 +1,30 @@
+[
+  {
+    "target_key": "exponential",
+    "target_tex": "$e^x(x^2-4x+6)-6-2x-tx^2/2$, $[-2,2]$",
+    "curvature_tex": "$-t+x^2+O(x^3)$",
+    "leading_tex": "\\frac{80\\sqrt5}{567}t^{9/2}",
+    "exponent": "9/2",
+    "coefficient_rational": "80/567"
+  },
+  {
+    "target_key": "polynomial",
+    "target_tex": "$x^8/56-tx^2/2$, $[-1,1]$",
+    "curvature_tex": "$-t+x^6$",
+    "leading_tex": "\\frac{7^{5/6}}{64}\\mathcal{E}_{3,2}t^{17/6}",
+    "exponent": "17/6",
+    "coefficient_rational": "1/64",
+    "coefficient_base": "7",
+    "coefficient_power": "5/6"
+  },
+  {
+    "target_key": "cosh",
+    "target_tex": "$\\cosh x-1-(1+t)x^2/2-x^4/24$, $[-1,1]$",
+    "curvature_tex": "$-t+x^4/24+O(x^6)$",
+    "leading_tex": "\\frac{10}{3}120^{1/4}\\mathcal{E}_{2,2}t^{13/4}",
+    "exponent": "13/4",
+    "coefficient_rational": "10/3",
+    "coefficient_base": "120",
+    "coefficient_power": "1/4"
+  }
+]

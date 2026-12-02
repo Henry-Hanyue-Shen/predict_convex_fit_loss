@@ -1,0 +1,4 @@
+target,curvature,leading,exponent,coefficient_from_archive,source
+"$e^x(x^2-4x+6)-6-2x-tx^2/2$, $[-2,2]$",$-t+x^2+O(x^3)$,$\frac{80\sqrt5}{567}t^{9/2}$,9/2,\frac{80\sqrt{5}}{567}t^{9/2},4.1_contact/MATH_CHECKS.json; target derivative check absent
+"$x^8/56-tx^2/2$, $[-1,1]$",$-t+x^6$,"$\frac{7^{5/6}}{64}\mathcal{E}_{3,2}t^{17/6}$",17/6,"\frac{1}{64}7^{5/6}\mathcal{E}_{3,2}t^{17/6}",4.4_table3/checks.json target=polynomial
+"$\cosh x-1-(1+t)x^2/2-x^4/24$, $[-1,1]$",$-t+x^4/24+O(x^6)$,"$\frac{10}{3}120^{1/4}\mathcal{E}_{2,2}t^{13/4}$",13/4,"\frac{10}{3}120^{1/4}\mathcal{E}_{2,2}t^{13/4}",4.4_table3/checks.json target=cosh

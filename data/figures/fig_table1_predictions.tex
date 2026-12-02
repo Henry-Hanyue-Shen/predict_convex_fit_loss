@@ -1,0 +1,21 @@
+\documentclass[border=4pt]{standalone}
+\input{figure_style.tex}
+\begin{document}
+\begin{tikzpicture}
+\FigureTitle{\S4.2 / Table 1 --- Predicted and reference loss}
+\begin{axis}[original,xmode=log,ymode=log,log basis x=2,
+  xlabel={Displacement $t$ (preference units)},
+  ylabel={Loss (cost units$^2\cdot$megawatts)},
+  xtick={0.25,0.5,1,2,4,8},xticklabels={0.25,0.5,1,2,4,8},
+  legend pos=north west,enlarge x limits=0.06]
+\addplot[series a,mark=none]
+  table[col sep=comma,x=t,y=predicted_loss]{csv/table1_predictions.csv};
+\addlegendentry{Prediction $Kt^{9/2}$}
+\addplot[only marks,mark=o,mark size=3pt,mark options={fill=white,line width=1pt}]
+  table[col sep=comma,x=t,y=reference_loss]{csv/table1_predictions.csv};
+\addlegendentry{60-digit reference}
+\end{axis}
+\FigureFooter{Six original displacements; the law underestimates the reference loss by 0.105--3.345\%.}
+\FigureBounds
+\end{tikzpicture}
+\end{document}

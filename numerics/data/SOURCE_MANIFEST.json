@@ -1,0 +1,127 @@
+[
+  {
+    "source": "02_sec5-1_contact_constants/FINAL_MATH_CHECKS.py",
+    "sha256": "f732222a46f6ea75869154c3e472554bdaa4bda70b3a0e5292f043b83f2e46a8",
+    "bytes": 1887
+  },
+  {
+    "source": "02_sec5-1_contact_constants/MATH_CHECKS.py",
+    "sha256": "e0592aa801ac0e09ce12b3360d4bd585faa713a7acc40370e9763a6d2207c7f5",
+    "bytes": 2431
+  },
+  {
+    "source": "04_sec5-3_table1_validation/qp_first_check_20261013/validate_dispatch_qp.py",
+    "sha256": "5d6bbff11542b9e81af0bf4001270a124374e7b793ee33e190e7b381e35c6395",
+    "bytes": 2494
+  },
+  {
+    "source": "04_sec5-3_table1_validation/qp_refinement/check_saved_nodes.py",
+    "sha256": "bef46afa658900d37c9a35365e4d9adca5d8ab4a9bdd4a2c35479d84be437d9f",
+    "bytes": 1266
+  },
+  {
+    "source": "04_sec5-3_table1_validation/reference_60digit/compute_dispatch_reference.py",
+    "sha256": "d3f5e434a6fcc21d47cbbedd89ad5ab3632b55850ba1cc080d90c8db51fd842a",
+    "bytes": 4075
+  },
+  {
+    "source": "05_sec5-4_table2_timing_screening/make_report.py",
+    "sha256": "9b449bb6728e997e66b8b776cda6fe37077414eaa9cfb6a577f3b4dbe819ef4e",
+    "bytes": 16035
+  },
+  {
+    "source": "05_sec5-4_table2_timing_screening/run_evidence.py",
+    "sha256": "a9ab2de74edcf7e5179df38570113524c89e27bcc3e8651ecdf87fd11881e5a5",
+    "bytes": 15895
+  },
+  {
+    "source": "06_sec5-4_full_dispatch/analyze_dispatch.py",
+    "sha256": "392c226812fbb784be85c2376d245124ee43d64f9625445709aa900b19a771a6",
+    "bytes": 9571
+  },
+  {
+    "source": "06_sec5-4_full_dispatch/audit_dispatch_model.py",
+    "sha256": "bd327f458799a2553e313e3f45b6c25661a40262d705bd6a1b63f193bb094266",
+    "bytes": 9340
+  },
+  {
+    "source": "06_sec5-4_full_dispatch/dispatch_model.py",
+    "sha256": "adc37c7c6f206d7f3f32329ef72fa17c6e6a83263393b3f523732eef74fd8e8a",
+    "bytes": 10792
+  },
+  {
+    "source": "06_sec5-4_full_dispatch/evidence_precheck.py",
+    "sha256": "a1819735c47e8ebe26933c3d03bc59a47f5297a8808737c29d422ff67f2bcc0e",
+    "bytes": 1912
+  },
+  {
+    "source": "06_sec5-4_full_dispatch/finalize_artifacts.py",
+    "sha256": "963f70e9f0628105dc407e456d31a423fb8e89bc7b19ff4d4d0fd19e937c2f4c",
+    "bytes": 7676
+  },
+  {
+    "source": "06_sec5-4_full_dispatch/run_dispatch.py",
+    "sha256": "28da8f0925ce74165acb7889cc1e049f4324bb1ccd1246292579fdd406cba741",
+    "bytes": 7202
+  },
+  {
+    "source": "07_fig2_fig3_data/extract_figures.py",
+    "sha256": "443573683306b0f1de1d616948506bfb0323a3d8eef7a58f7585f825483e4226",
+    "bytes": 19277
+  },
+  {
+    "source": "08_sec6-1_table3_sec6-2_eq21/check_examples.py",
+    "sha256": "7229254445ab77024a4943983daf4d65a1948a6202d81e3f40a18c0696a4187d",
+    "bytes": 1739
+  },
+  {
+    "source": "09_sec6-3_table4/exponential_cosine/independent_reference.py",
+    "sha256": "874d11a6a638ea43928900e30c0dd820a785b3219c114c78f5246cb3f771316e",
+    "bytes": 9792
+  },
+  {
+    "source": "09_sec6-3_table4/exponential_cosine/qp_baseline/qp_support_baseline.py",
+    "sha256": "7981bbc6768bce0ddffd67a497a59c3c019620e30e9b993e12877f35be3fe80e",
+    "bytes": 9469
+  },
+  {
+    "source": "09_sec6-3_table4/exponential_cosine/qp_baseline/summarize_baseline.py",
+    "sha256": "87df97d5bb19446438f652cbd50d58a5a399555f5a12f8ee414059be7dd64211",
+    "bytes": 10211
+  },
+  {
+    "source": "09_sec6-3_table4/exponential_cosine/run_law.py",
+    "sha256": "1c96f752a48e7107f6c9873ae0aa5c19b29dc8062481c20f69384492dc19abe5",
+    "bytes": 4556
+  },
+  {
+    "source": "09_sec6-3_table4/three_added_families/qp_baseline/multiple_qp_baseline.py",
+    "sha256": "c8abae3e60b780ef4f2d5a1c0d1041b6f4967d559093f6217fd3803748ad5d2f",
+    "bytes": 10927
+  },
+  {
+    "source": "09_sec6-3_table4/three_added_families/qp_baseline/summarize_multiple.py",
+    "sha256": "f8ddd62cdb6f223dc0dc52852b8467d2c39af9f1289ef34526aa3758f4f5910b",
+    "bytes": 13524
+  },
+  {
+    "source": "09_sec6-3_table4/three_added_families/reference/precheck.py",
+    "sha256": "5ff3f44a503192f04098b3d128d2a34edf2d7637dac3b0eacec4721332bfd22b",
+    "bytes": 1574
+  },
+  {
+    "source": "09_sec6-3_table4/three_added_families/reference/reference.py",
+    "sha256": "fc538c3d873f29a3b1dfa88042106634061904dd851d595e70774a5cce84dd87",
+    "bytes": 10748
+  },
+  {
+    "source": "09_sec6-3_table4/three_added_families/reference/summarize.py",
+    "sha256": "de95a7325f3f2d1cf3c24416c826234479e9601faae24fa6cb05a5c11882ba97",
+    "bytes": 3827
+  },
+  {
+    "source": "09_sec6-3_table4/validate_ranges.py",
+    "sha256": "82827d471151ea4d9df420802494f36b0f6df5bbea01c9c39c41fbad5fc868ac",
+    "bytes": 1288
+  }
+]

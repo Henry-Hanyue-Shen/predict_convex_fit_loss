@@ -1,0 +1,26 @@
+\documentclass[border=4pt]{standalone}
+\input{figure_style.tex}
+\begin{document}
+\begin{tikzpicture}
+\FigureTitle{\S4.5 / Table 4 --- Angular-family parameter error}
+\begin{axis}[original,xmode=log,
+  xlabel={Squared-loss budget on the unit disk (dimensionless)},
+  ylabel={Parameter error (\%)},xtick={1e-10,1e-8,1e-6},
+  legend pos=south west,enlarge x limits=0.06,ymax=2]
+\addplot[series a,mark=o,mark options={fill=white,solid}]
+  table[col sep=comma,x=budget,y=cosine_error_percent]{csv/table4_errors.csv};
+\addlegendentry{Exponential cosine}
+\addplot[series b,mark=square,mark options={fill=white,solid}]
+  table[col sep=comma,x=budget,y=nested_error_percent]{csv/table4_errors.csv};
+\addlegendentry{Nested exponential}
+\addplot[series c,mark=triangle*,mark options={fill=black,solid}]
+  table[col sep=comma,x=budget,y=fourfold_error_percent]{csv/table4_errors.csv};
+\addlegendentry{Fourfold energy}
+\addplot[series d,mark=diamond,mark options={fill=white,solid}]
+  table[col sep=comma,x=budget,y=twoharmonic_error_percent]{csv/table4_errors.csv};
+\addlegendentry{Two-harmonic energy}
+\end{axis}
+\FigureFooter{Budgets $10^{-6}$, $10^{-8}$ and $10^{-10}$, as in Table 4 of the paper.}
+\FigureBounds
+\end{tikzpicture}
+\end{document}

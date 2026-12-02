@@ -1,0 +1,37 @@
+\documentclass[border=4pt]{standalone}
+\input{figure_style.tex}
+\begin{document}
+\begin{tikzpicture}
+\FigureTitle{Dispatch and paired objective changes --- \S4.3}
+\begin{axis}[panel,title={(a) Best feasible candidate per record},
+  xlabel={Record index (ordered by $t$)},ylabel={Unit-1 power $P_1$ (megawatts)},
+  xmin=0,xmax=110,ymin=20,ymax=80,xtick={1,36,72,108},
+  legend style={at={(0.03,0.03)},anchor=south west,font=\fontsize{9}{11}\selectfont}]
+\addplot[name path=lower,draw=none,const plot,forget plot]
+  table[col sep=comma,x=record_index,y=correction_left_MW]{csv/dispatch.csv};
+\addplot[name path=upper,draw=none,const plot,forget plot]
+  table[col sep=comma,x=record_index,y=correction_right_MW]{csv/dispatch.csv};
+\addplot[pattern=north east lines,pattern color=black,draw=none]
+  fill between[of=lower and upper];
+\addlegendentry{Correction interval}
+\addplot[only marks,mark=o,mark size=1.5pt,mark options={fill=white}]
+  table[col sep=comma,x=record_index,y=P1_original_MW]{csv/dispatch.csv};
+\addlegendentry{Original objective}
+\addplot[only marks,mark=square*,mark size=1.3pt]
+  table[col sep=comma,x=record_index,y=P1_surrogate_MW]{csv/dispatch.csv};
+\addlegendentry{Surrogate objective}
+\end{axis}
+\begin{axis}[right panel,title={(b) Paired change distribution},xmode=log,
+  xlabel={Absolute objective change (cost units)},
+  ylabel={Cumulative fraction of all pairs (\%)},
+  ymin=0,ymax=105,ytick={0,25,50,75,100},
+  xtick={1e-12,1e-10,1e-8},enlarge x limits=0.05]
+\addplot[black,const plot,mark=o,mark size=2pt,mark options={fill=white}]
+  table[col sep=comma,x=paired_positive_change,y=paired_cdf_percent]{csv/dispatch.csv};
+\node[anchor=south east,align=right,fill=white,font=\small,inner sep=3pt]
+  at (rel axis cs:0.97,0.04) {\DispatchPairs\ pairs in total\\\DispatchZeros\ exact zeros\\\DispatchPositive\ positive changes};
+\end{axis}
+\FigureFooter{Unit 1 rounds to 75 megawatts in all \DispatchRecords\ records. The distribution includes zeros; the log axis shows positive changes.}
+\FigureBounds
+\end{tikzpicture}
+\end{document}
