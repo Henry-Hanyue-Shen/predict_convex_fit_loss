@@ -6,7 +6,7 @@ Henry H. Shen and Pavel B. Dubovski. *Predicting Convex-Fitting Loss Near Critic
 - [`numerics/`](numerics/) — Rust programs and comparisons.
 - [`data/`](data/) — Original runs, figures and source map.
 
-The theorems and deductions of the paper are formalized in `lean/` with the assistance of large language models.
+The theorems and deductions of the paper are formalized in `lean/` with the assistance of large language models. Released under the MIT License ([`LICENSE`](LICENSE)).
 
 ## Quick start
 
