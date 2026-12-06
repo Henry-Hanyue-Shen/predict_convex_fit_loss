@@ -55,8 +55,8 @@
     "id": 3,
     "paper_location": "Abstract; §1; §5",
     "quantity": "96-query median totals (ms)",
-    "printed": "33.0",
-    "fixture_value": "33.0",
+    "printed": "33.017",
+    "fixture_value": "33.017",
     "source": {
       "file": "4.3_timing_screening/summary.json",
       "pointer": "/timing/7/total_wall_seconds/median",
@@ -2261,7 +2261,7 @@
     "id": "A1",
     "paper_location": "§4.3 timing paragraph",
     "quantity": "median total difference",
-    "printed": "about 32 ms",
+    "printed": "32.365 ms",
     "source": {
       "file": "4.3_timing_screening/summary.json",
       "pointer": "/timing/7/total_wall_seconds/median",

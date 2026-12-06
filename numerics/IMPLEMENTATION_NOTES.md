@@ -73,7 +73,7 @@ and the vendored solver's linear algebra.
    targets, in paper order, with complete leading coefficients. This extra
    check is identified separately from the original run records.
 
-Rust does not reproduce the paper's measured times—Table 2, 0.652 milliseconds (ms) against 33.0 ms, the 0.520 ms contact calculation and “about 32 ms”—from the original Python implementation (CPython 3.12.14, NumPy 2.5.4, SciPy 1.18.1, Clarabel 0.11.1, one thread, AMD Ryzen 7 8845HS, Windows 11), recorded in [`data/`](../data/README.md).
+Rust does not reproduce the paper's measured times—Table 2, 0.652 milliseconds (ms) against 33.017 ms, the 0.520 ms contact calculation and the 32.365 ms difference—from the original Python implementation (CPython 3.12.14, NumPy 2.5.4, SciPy 1.18.1, Clarabel 0.11.1, one thread, AMD Ryzen 7 8845HS, Windows 11), recorded in [`data/`](../data/README.md).
 
 ## Vendored SLSQP provenance and license
 

@@ -47,7 +47,7 @@ Dependency order and output formats are described in [IMPLEMENTATION_NOTES.md](I
 - Every deterministic number reproduces at printed precision (**67/67**).
 - For Table 1 and its follow-up, **13 of 19 QPs** have identical printed discrepancies and statuses. Six differ in their last digits or status: the solver stops at binary64 accuracy, and the convexity lift carries the last iterate into the printed digits. The binary64 cross-check is **1.27e-11**, against the printed **1.16e-11**.
 - The dispatch claims hold across **108 records and 3852 local calls**: unit 1 remains at 75 megawatts (MW), the maximum paired objective change rounds to **3.85e-8**, and coordinate changes stay below **7.70e-4** MW or thermal megawatts. Table 4 also agrees at printed precision.
-- Rust does not reproduce the paper's measured times—Table 2, 0.652 milliseconds (ms) against 33.0 ms, the 0.520 ms contact calculation and “about 32 ms”—from the original Python implementation (CPython 3.12.14, NumPy 2.5.4, SciPy 1.18.1, Clarabel 0.11.1, one thread, AMD Ryzen 7 8845HS, Windows 11), recorded in [`data/`](../data/README.md).
+- Rust does not reproduce the paper's measured times—Table 2, 0.652 milliseconds (ms) against 33.017 ms, the 0.520 ms contact calculation and the 32.365 ms difference—from the original Python implementation (CPython 3.12.14, NumPy 2.5.4, SciPy 1.18.1, Clarabel 0.11.1, one thread, AMD Ryzen 7 8845HS, Windows 11), recorded in [`data/`](../data/README.md).
 
 The saved [verification report](output/VERIFY_REPORT.md) and [COMPARISON.md](COMPARISON.md) give the results of the completed run on 2026-12-01.
 

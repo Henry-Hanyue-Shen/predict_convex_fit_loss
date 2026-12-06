@@ -59,7 +59,7 @@ Alternatively, verify with `(cd data && sha256sum -c SHA256SUMS.txt)`. Building 
 | Angular references and QPs | Python 3.12.3 or 3.12.11 for references, 60/90-digit and independent binary64 checks; Windows 11 for QPs using the interval software versions above |
 | Figure 1 | Python standard library and binary64; machine and version unrecorded |
 
-Rust does not reproduce the paper's measured times—Table 2, 0.652 milliseconds (ms) against 33.0 ms, the 0.520 ms contact calculation and “about 32 ms”—from the original Python implementation (CPython 3.12.14, NumPy 2.5.4, SciPy 1.18.1, Clarabel 0.11.1, one thread, AMD Ryzen 7 8845HS, Windows 11), recorded here.
+Rust does not reproduce the paper's measured times—Table 2, 0.652 milliseconds (ms) against 33.017 ms, the 0.520 ms contact calculation and the 32.365 ms difference—from the original Python implementation (CPython 3.12.14, NumPy 2.5.4, SciPy 1.18.1, Clarabel 0.11.1, one thread, AMD Ryzen 7 8845HS, Windows 11), recorded here.
 [`NUMBER_MAP.md`](NUMBER_MAP.md) maps printed numbers; [implementation notes](../numerics/IMPLEMENTATION_NOTES.md#original-archive-and-environments) detail the environments.
 
 ## Metadata changes
