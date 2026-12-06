@@ -7,7 +7,7 @@ This report compares newly computed Rust outputs with all 134 source entries. De
 | 0 | 4.2 | law error range (%) | deterministic | -0.105 | -1.0461962433404823e-1 | PASS |
 | 1 | 4.2 | law error range (%) | deterministic | -3.345 | -3.3448535107145987e0 | PASS |
 | 2 | 4.3 | 96-query median totals (ms) | timing | 0.652 | 2.6657500000000001e-1 | MEASURED |
-| 3 | 4.3 | 96-query median totals (ms) | timing | 33.0 | 7.2646119999999996e0 | MEASURED |
+| 3 | 4.3 | 96-query median totals (ms) | timing | 33.017 | 7.2646119999999996e0 | MEASURED |
 | 4 | 4.1 | P* | deterministic | 47.3927425110 | 4.7392742511048255e1 | PASS |
 | 5 | 4.1 | rho* | deterministic | 123.5145606640 | 1.2351456066396609e2 | PASS |
 | 6 | 4.1 | kappa | deterministic | 0.00129863225145 | 1.2986322514466160e-3 | PASS |

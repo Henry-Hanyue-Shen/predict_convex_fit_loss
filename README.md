@@ -18,4 +18,4 @@ cargo run --release --locked --bin run_all
 ![Predicted and 60-digit reference losses](data/figures/fig_table1_predictions.png)
 Predictions underestimate reference losses by 0.105–3.345%.
 
-The Rust programs do not reproduce the measured times in the paper: Table 2, 0.652 milliseconds (ms) against 33.0 ms, the 0.520 ms contact calculation and “about 32 ms”. Those times come from the original Python implementation (CPython 3.12.14, NumPy 2.5.4, SciPy 1.18.1, Clarabel 0.11.1, one thread, AMD Ryzen 7 8845HS, Windows 11), whose records are in `data/`.
+The Rust programs do not reproduce the measured times in the paper: Table 2, 0.652 milliseconds (ms) against 33.017 ms, the 0.520 ms contact calculation and the 32.365 ms difference. Those times come from the original Python implementation (CPython 3.12.14, NumPy 2.5.4, SciPy 1.18.1, Clarabel 0.11.1, one thread, AMD Ryzen 7 8845HS, Windows 11), whose records are in `data/`.

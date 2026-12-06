@@ -46,7 +46,7 @@
   },
   {
     "quantity": "96-query median totals (ms)",
-    "printed": "33.0",
+    "printed": "33.017",
     "file": "05_sec5-4_table2_timing_screening/summary.json",
     "status": "found",
     "matched_token": "0.0330165",
