@@ -32,7 +32,7 @@ solver-dependent values that agree with the printed value.
 | §4.1 `rho*` | 123.51456066396609… | same | 123.5145606640 | PASS; 8.8e-62 |
 | §4.1 `kappa` | 1.2986322514466161e-3 | same | 0.00129863225145 | PASS; 1.5e-60 |
 | §4.1 `lambda` | 1.5561666414964823e-4 | same | 0.000155616664150 | PASS; 1.4e-60 |
-| §4.1 `K` | 1.0703837477342859e-4 | same | 1.070383747734286e-4 | PASS; 3.2e-62 |
+| §4.1 `K` | 1.0703837477342859e-4 | same | 1.07038374773e-4 | PASS; 3.2e-62 |
 | §4.1 six predictions `K t^(9/2)` | 2.09059e-7, 4.73047e-6, 1.07038e-4, 2.42200e-3, 5.48036e-2, 1.24006 | same | same | PASS (6 of 6) |
 | §4.1 budget, `t_pred`, `rho_pred` | 0.0065, 2.4906075488, 121.0239531152 | same | same | PASS |
 | §4.2 six `E_ref` (Table 1) | 2.09278e-7, 4.74039e-6, 1.07488e-4, 2.44244e-3, 5.57362e-2, 1.28298 | same | same | PASS; relative differences from Python at most 4.2e-58 |
@@ -40,7 +40,7 @@ solver-dependent values that agree with the printed value.
 | §4.2 reference endpoints | all seven rows | same | 28.925 and 65.860 for `t=8` | PASS; relative differences from Python at most 2.8e-51 (the Python moment tolerance was 1e-48) |
 | §4.2 dual potential samples | 39 per row, all positive, 7 rows; minimum 4.55e-7 at `t=0.25` | minimum values agree to 4e-50 or better | 39 | PASS |
 | §4.2 reference root mean square error (RMSE) at `t_pred` | 0.0100525101 | same | 0.0100525101 | PASS |
-| §4.3 borderline query | `t`=2.48938518, predicted 0.00648566, fitted 0.00655391 | same | same | PASS |
+| §4.3 borderline query | `t`=2.4893851789, predicted 0.00648566, fitted 0.00655391 | same | same | PASS |
 | §4.3 screening counts | 6/6, 24/24 and 95/96 agreements; 1 selective fit; 96/96 after selective fitting | same | same | PASS |
 | §4.3 dispatch protocol counts | 108 records, 3852 calls | same | same | PASS |
 | §4.3 widest correction interval | [28.925174…, 65.860367…] megawatts (MW) | same | [28.925, 65.860] | PASS |
@@ -109,7 +109,7 @@ Thirteen of the 19 QPs match at printed precision and status. Six differ:
   or fifth digit, which moves the fifth digit of the discrepancy.
 
 The lift drives the growing discrepancy at `t=8` under refinement
-(0.00126%, 0.01319%, 0.26357%, then 0.40738% at 8193 nodes), as in Section 4.2.
+(0.0012552%, 0.013191%, 0.26357%, then 0.40738% at 8193 nodes), as in Section 4.2.
 
 **Binary64 against the 60-digit references.** Largest relative difference of
 the six losses: Python 1.16e-11, Rust 1.27e-11, printed 1.16e-11. **DIFF.**

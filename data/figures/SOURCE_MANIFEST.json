@@ -160,7 +160,7 @@
     "table4.csv": "5ec212c1dc283ee2f5763b6233b0172a1379c12d31e24c784927fe3e3aa7e3a3",
     "table4_errors.csv": "4220fb7b7de3f9abb036f7fbb341214a79c24f9b79c5432b394291edbf762311",
     "timing.csv": "fdbd5f5cc5faddb0f39602c3e58668ba904a14bbb236f5af5bee3d8dfee6855e",
-    "value_checks.csv": "0baee4a9c9fe89b4a177ae492307f021600e367a47256fc88d39bf00b755e200"
+    "value_checks.csv": "e966828a0866ef9ddace52549cbe3f2600cfc6dc77b498655662fdba79ee46eb"
   },
   "checks": {
     "PASS": 129,

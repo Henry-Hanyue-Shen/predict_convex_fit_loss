@@ -139,8 +139,8 @@
     "id": 8,
     "paper_location": "§4.1",
     "quantity": "K",
-    "printed": "1.070383747734286e-4",
-    "fixture_value": "1.070383747734286e-4",
+    "printed": "1.07038374773e-4",
+    "fixture_value": "1.07038374773e-4",
     "source": {
       "file": "4.1_contact/FINAL_MATH_CHECKS.json",
       "pointer": "/K"
@@ -156,8 +156,8 @@
     "id": 9,
     "paper_location": "§4.1",
     "quantity": "K (pre-fit record)",
-    "printed": "1.070383747734286e-4",
-    "fixture_value": "1.070383747734286e-4",
+    "printed": "1.07038374773e-4",
+    "fixture_value": "1.07038374773e-4",
     "source": {
       "file": "4.1_predictions/predictions-before-fitting.json",
       "pointer": "/K"
@@ -1470,8 +1470,8 @@
     "id": 88,
     "paper_location": "§4.3",
     "quantity": "borderline query",
-    "printed": "2.48938518",
-    "fixture_value": "2.48938518",
+    "printed": "2.4893851789",
+    "fixture_value": "2.4893851789",
     "source": {
       "file": "4.3_timing_screening/summary.json",
       "pointer": "/screening/2/disagreements/0/t"
@@ -2377,7 +2377,7 @@
     "id": "A8",
     "paper_location": "§4.2 inverse prediction",
     "quantity": "RMSE budget excess",
-    "printed": "0.5251%",
+    "printed": "0.525%",
     "source": {
       "file": "4.2_table1/reference_60digit/reference-results.json",
       "pointer": "/rows/6/reference_RMSE",
@@ -2427,7 +2427,7 @@
     "id": "A11",
     "paper_location": "§4.2 empirical error relation",
     "quantity": "displacement at 0.5% error",
-    "printed": "1.19",
+    "printed": "1.20",
     "source": {
       "file": "4.2_table1/reference_60digit/reference-results.json",
       "pointer": "/rows/2/prediction_relative_percent",
@@ -2495,7 +2495,7 @@
     "id": "A15",
     "paper_location": "§4.2 refinement paragraph",
     "quantity": "coarse-grid discrepancy at t=8",
-    "printed": "0.00126%",
+    "printed": "0.0012552%",
     "source": {
       "file": "4.2_table1/qp_refinement/refinement.json",
       "pointer": "/results/5/reference_difference_percent"

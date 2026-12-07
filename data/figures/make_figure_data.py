@@ -439,7 +439,7 @@ def write_macros(ts, nodes, ref, slope, count, budget, disagreements, records, p
     values = {
         'ContactPower': number(ref['P_star']), 'ContactRho':number(ref['rho_star']),
         'ErrorSlope':slope, 'LossBudget':budget, 'ScreeningCount':count,
-        'DisagreementT':format(disagreements[0]['t'], '.8f'),
+        'DisagreementT':format(disagreements[0]['t'], '.10f'),
         'DispatchRecords':len(records), 'DispatchPairs':len(pairs), 'DispatchZeros':zeros,
         'DispatchPositive':len(pairs)-zeros,
         'DispatchMaximum':max(x[0] for x in pairs),

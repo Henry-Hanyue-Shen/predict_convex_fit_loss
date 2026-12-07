@@ -121,7 +121,7 @@
   },
   {
     "quantity": "K",
-    "printed": "1.070383747734286e-4",
+    "printed": "1.07038374773e-4",
     "file": "02_sec5-1_contact_constants/FINAL_MATH_CHECKS.json",
     "status": "found",
     "matched_token": "0.00010703837477342859466850421622769898258798765034525962490047899654090019513502466",
@@ -136,7 +136,7 @@
   },
   {
     "quantity": "K (pre-fit record)",
-    "printed": "1.070383747734286e-4",
+    "printed": "1.07038374773e-4",
     "file": "03_sec5-2_predictions/predictions-before-fitting.json",
     "status": "found",
     "matched_token": "0.000107038374773428594668504216227698982587987650345259624900479",
@@ -1322,7 +1322,7 @@
   },
   {
     "quantity": "borderline query",
-    "printed": "2.48938518",
+    "printed": "2.4893851789",
     "file": "05_sec5-4_table2_timing_screening/summary.json",
     "status": "found",
     "matched_token": "2.4893851789280466",
