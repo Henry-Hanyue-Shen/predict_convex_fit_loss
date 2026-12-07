@@ -79,7 +79,7 @@ Corrected fits feasible,19,19,PASS,
 77 medians (ms),5106.1166000000002895831130445003509521484375,5106.117,PASS,4.3_timing_screening/summary.json#/timing/8/query_wall_seconds/median
 78 medians (ms),5114.609099999999671126715838909149169921875,5114.609,PASS,4.3_timing_screening/summary.json#/timing/8/total_wall_seconds/median
 48 budget 65(0.01)^2,0.0065,0.0065,PASS,4.1_contact/FINAL_MATH_CHECKS.json#/rmse_budget_to_integral
-88 borderline query,2.4893851789280466,2.48938518,PASS,4.3_timing_screening/summary.json#/screening/2/disagreements/0/t
+88 borderline query,2.4893851789280466,2.4893851789,PASS,4.3_timing_screening/summary.json#/screening/2/disagreements/0/t
 89 borderline query,0.006485656663377297,0.00648566,PASS,4.3_timing_screening/summary.json#/screening/2/disagreements/0/predicted_loss
 90 borderline query,0.006553914115752886,0.00655391,PASS,4.3_timing_screening/summary.json#/screening/2/disagreements/0/fitted_loss
 Screening agreement,95,95 of 96,PASS,Matched repetition and query index
@@ -128,5 +128,5 @@ Table 4 twoharmonic status,Solved,Solved,PASS,
 1 law error range (%),3.34485351071459868239061270733028738357368487682683255722837,3.345,PASS,4.2_table1/reference_60digit/reference-results.json#/rows/5/prediction_relative_percent
 4 P*,47.392742511048254738912052153332033533658916509958243124731601255532285891781573,47.3927425110,PASS,4.1_contact/FINAL_MATH_CHECKS.json#/P_star
 5 rho*,123.51456066396609622039405354456870530661938444158421525975698914880687899162334,123.5145606640,PASS,4.1_contact/FINAL_MATH_CHECKS.json#/rho_star
-8 K,0.00010703837477342859466850421622769898258798765034525962490047899654090019513502466,1.070383747734286e-4,PASS,4.1_contact/FINAL_MATH_CHECKS.json#/K
-9 K (pre-fit record),0.000107038374773428594668504216227698982587987650345259624900479,1.070383747734286e-4,PASS,4.1_predictions/predictions-before-fitting.json#/K
+8 K,0.00010703837477342859466850421622769898258798765034525962490047899654090019513502466,1.07038374773e-4,PASS,4.1_contact/FINAL_MATH_CHECKS.json#/K
+9 K (pre-fit record),0.000107038374773428594668504216227698982587987650345259624900479,1.07038374773e-4,PASS,4.1_predictions/predictions-before-fitting.json#/K

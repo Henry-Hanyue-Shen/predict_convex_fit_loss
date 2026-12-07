@@ -12,8 +12,8 @@ This report compares newly computed Rust outputs with all 134 source entries. De
 | 5 | 4.1 | rho* | deterministic | 123.5145606640 | 1.2351456066396609e2 | PASS |
 | 6 | 4.1 | kappa | deterministic | 0.00129863225145 | 1.2986322514466160e-3 | PASS |
 | 7 | 4.1 | lambda | deterministic | 0.000155616664150 | 1.5561666414964822e-4 | PASS |
-| 8 | 4.1 | K | deterministic | 1.070383747734286e-4 | 1.0703837477342860e-4 | PASS |
-| 9 | 4.1 | K (pre-fit record) | deterministic | 1.070383747734286e-4 | 1.0703837477342860e-4 | PASS |
+| 8 | 4.1 | K | deterministic | 1.07038374773e-4 | 1.0703837477342860e-4 | PASS |
+| 9 | 4.1 | K (pre-fit record) | deterministic | 1.07038374773e-4 | 1.0703837477342860e-4 | PASS |
 | 10 | 4.1 | K t^(9/2) | deterministic | 2.09059e-7 | 2.0905932572935273e-7 | PASS |
 | 11 | 4.1 | K t^(9/2) | deterministic | 4.73047e-6 | 4.7304725405924028e-6 | PASS |
 | 12 | 4.1 | K t^(9/2) | deterministic | 1.07038e-4 | 1.0703837477342860e-4 | PASS |
@@ -92,7 +92,7 @@ This report compares newly computed Rust outputs with all 134 source entries. De
 | 85 | 4.3 | QP status counts | solver-dependent | 378 | 3.7800000000000000e2 | REPORTED |
 | 86 | 4.3 | QP status counts | solver-dependent | 177 | 1.7700000000000000e2 | REPORTED |
 | 87 | 4.3 | QP status counts | solver-dependent | 201 | 2.0100000000000000e2 | REPORTED |
-| 88 | 4.3 | borderline query | deterministic | 2.48938518 | 2.4893851789280466e0 | PASS |
+| 88 | 4.3 | borderline query | deterministic | 2.4893851789 | 2.4893851789280466e0 | PASS |
 | 89 | 4.3 | borderline query | deterministic | 0.00648566 | 6.4856566633772969e-3 | PASS |
 | 90 | 4.3 | borderline query | deterministic | 0.00655391 | 6.5539141157521944e-3 | PASS |
 | 91 | 4.3 | settings, SLSQP calls | deterministic | 108 | 1.0800000000000000e2 | PASS |
